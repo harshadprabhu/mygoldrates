@@ -5440,6 +5440,43 @@ document.getElementById('mkGo').addEventListener('click',function(){
 
     convert_legacy_pages()
 
+    # ---- AdSense: prune thin, near-duplicate templated pages (owner, 29 Nov
+    # 2026). Per-jeweller "<brand> gold rate today", brand-vs-brand comparison
+    # and overseas pages are near-copies of each other and of the city pages -
+    # the pattern Google's "low value / scaled content" check flags. They stay
+    # live for a direct visitor but are noindexed, dropped from the sitemap, and
+    # (by strip_ads below, which skips noindexed pages) carry no ad script. The
+    # core city pages, which carry their own local content, are left indexed.
+    _country_locs = {f"gold-rate-today-in-{c['slug']}" for c in COUNTRIES}
+    def _low_value_slug(loc):
+        if loc in _country_locs:
+            return True
+        if "-vs-" in loc and "gold-rate" in loc:
+            return True
+        # "<brand>-gold-rate-<something>" but never the core "gold-rate-*" pages
+        if re.match(r"^[a-z0-9-]+-gold-rate-[a-z-]+$", loc) and not loc.startswith("gold-rate-"):
+            return True
+        return False
+    extra_urls[:] = [t for t in extra_urls if not _low_value_slug(t[0])]
+    _pruned = 0
+    for _fn in os.listdir("docs"):
+        if not _fn.endswith(".html") or not _low_value_slug(_fn[:-5]):
+            continue
+        _p = os.path.join("docs", _fn)
+        with open(_p, encoding="utf-8") as _fh:
+            _h = _fh.read()
+        if re.search(r'<meta name="robots" content="noindex', _h):
+            continue
+        _h2, _n = re.subn(r'<meta name="robots" content="[^"]*">',
+                          '<meta name="robots" content="noindex, follow">', _h, count=1)
+        if _n == 0:
+            _h2 = _h.replace("</head>", '<meta name="robots" content="noindex, follow">\n</head>', 1)
+        if _h2 != _h:
+            with open(_p, "w", encoding="utf-8") as _fh:
+                _fh.write(_h2)
+            _pruned += 1
+    print(f"adsense prune: noindexed {_pruned} thin templated pages (per-brand / vs / overseas)")
+
     # ---- AdSense: no ads where Google's policy forbids them (owner, 18 Nov 2026)
     # The site uses Auto ads: any page that loads the script can get ads.
     # AdSense flags ads on screens without publisher content (the 404 page,
