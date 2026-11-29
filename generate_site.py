@@ -400,19 +400,17 @@ def site_links_html():
         f'<a href="{SITE_URL}/news">Gold news</a>'
         f'<a href="{SITE_URL}/jewellers-digest">Jewellers Digest</a>'
         f'<a href="{SITE_URL}/inquiry">Daily rate alerts</a>'
-        # every page links the big jewellers' pages and the guides, so search
-        # engines have many paths to them (not only /gold-rate-by-jeweller)
-        '<h3>Gold rate at popular jewellers</h3>'
-        + "".join(f'<a href="{SITE_URL}/{sl}-gold-rate-today">{nm}</a>' for nm, sl in (
-            ("Tanishq", "tanishq"), ("Malabar Gold", "malabar"), ("Kalyan Jewellers", "kalyan-jewellers"),
-            ("Joyalukkas", "joyalukkas"), ("GRT Jewellers", "grt-jewellers"), ("PN Gadgil", "pn-gadgil"),
-            ("Senco Gold", "senco"), ("Indriya", "indriya"), ("CaratLane", "caratlane"),
-            ("Reliance Jewels", "reliance-jewels"), ("Bhima Jewels", "bhima-jewels"), ("Candere", "candere")))
-        + '<h3>Guides</h3>'
+        # the guides are linked from every page so search engines (and readers)
+        # have many paths to them
+        '<h3>Guides</h3>'
         f'<a href="{SITE_URL}/learn/making-charges-explained">Making charges explained</a>'
         f'<a href="{SITE_URL}/learn/22k-vs-24k-gold">22K vs 24K gold</a>'
         f'<a href="{SITE_URL}/learn/gold-hallmarking">Gold hallmarking &amp; HUID</a>'
         f'<a href="{SITE_URL}/learn/how-gold-rates-are-set">How gold rates are set</a>'
+        f'<a href="{SITE_URL}/learn/best-time-to-buy-gold">Best time to buy gold</a>'
+        f'<a href="{SITE_URL}/learn/gst-on-gold">GST on gold explained</a>'
+        f'<a href="{SITE_URL}/learn/selling-old-gold">Selling old gold</a>'
+        f'<a href="{SITE_URL}/learn/digital-gold-vs-physical-gold">Digital vs physical gold</a>'
         + '<h3>Gold rate by city</h3>'
         + "".join(f'<a href="{SITE_URL}/gold-rate-today-in-{loc_slug(p)}">{p}</a>'
                   for p in LOCATIONS if p in INDEXED_PLACES and is_city(p))
@@ -2022,6 +2020,258 @@ def _articles(rate_str, med, inr):
     <li><strong>Buy coins separately</strong> if you want gold for investment:
     making charges on coins are 2–5%, far lower than jewellery.</li>
   </ul>"""),
+
+        ("best-time-to-buy-gold",
+         "Best Time to Buy Gold in India - Festivals, Dips & Timing | MyGoldRates",
+         "When is the best time to buy gold in India? How Akshaya Tritiya, "
+         "Dhanteras, the wedding season and price dips affect your timing.",
+         "The Best Time to Buy Gold in India",
+         f"""
+  <p>There are two very different questions hiding inside "when should I buy
+  gold?" One is cultural — which days are considered auspicious to bring gold
+  home. The other is financial — when is the price likely to be in your favour.
+  They rarely point to the same date, and understanding the difference will save
+  you both money and second-guessing.</p>
+
+  <h2>The auspicious-day calendar</h2>
+  <p>Several days in the Hindu calendar are traditionally linked to buying gold,
+  and demand (and footfall at jewellers) spikes around them:</p>
+  <ul>
+    <li><strong>Akshaya Tritiya</strong> (April–May) — considered the single most
+    auspicious day to buy gold, on the belief that anything begun that day grows.
+    Jewellers run their biggest campaigns around it.</li>
+    <li><strong>Dhanteras</strong> and <strong>Diwali</strong> (October–November)
+    — the festival of wealth; buying even a small coin is customary.</li>
+    <li><strong>Pushya Nakshatra</strong> — a monthly star-day many families
+    prefer for precious-metal purchases.</li>
+    <li><strong>Navratri, Ugadi, Gudi Padwa, Baisakhi and Onam</strong> — regional
+    new-year and festival days when buying gold is traditional.</li>
+  </ul>
+  <p>The catch: because demand peaks on these days, jewellers rarely discount the
+  metal, and making charges are often at their highest. The auspicious premium is
+  real. Many buyers get the best of both worlds by booking the gold a few days
+  <em>before</em> the festival at a calmer rate and taking delivery on the day.</p>
+
+  <h2>What actually moves the price</h2>
+  <p>Day to day, the Indian gold rate is set by three things: the international
+  spot price, the rupee-to-dollar exchange rate, and local duties — not by the
+  festival calendar. We explain the full chain in
+  <a href="{SITE_URL}/learn/how-gold-rates-are-set">how gold rates are set</a>.
+  Because the first two move constantly, the rate on any given auspicious day is
+  essentially random — sometimes high, sometimes low.</p>
+  <p>If your goal is to buy at a good price rather than on a good day, the useful
+  habit is to watch the trend and buy on dips. Gold tends to firm up when global
+  uncertainty rises, the dollar weakens, or interest-rate expectations fall, and
+  to soften when the opposite happens. You do not need to predict any of this —
+  you just need to be ready when a dip appears.</p>
+
+  <h2>A practical approach</h2>
+  <ul>
+    <li><strong>Track the rate, don't guess it.</strong> Check the
+    <a href="{SITE_URL}/">live gold rate</a> across jewellers and set a
+    price-drop alert so you are told when it falls to your target, instead of
+    checking daily.</li>
+    <li><strong>Average your buying.</strong> For investment, buying a fixed
+    rupee amount every month (a gold SIP) smooths out the highs and lows far
+    better than trying to time one perfect purchase. Our
+    <a href="{SITE_URL}/gold-sip-calculator">gold SIP calculator</a> shows how
+    this builds up.</li>
+    <li><strong>Separate "occasion" buying from "investment" buying.</strong> Buy
+    the festive piece when the occasion calls for it; buy investment gold on
+    price, in coins or bars where making charges are lowest.</li>
+    <li><strong>Mind the wedding season.</strong> Demand (and sometimes local
+    premiums) rise through the winter and spring wedding months; booking earlier
+    in the year can mean a calmer rate.</li>
+  </ul>
+  <p>In short: pick the day for the ritual, and the price for the investment. The
+  two do not have to be the same purchase. This article is general information,
+  not investment advice.</p>"""),
+
+        ("selling-old-gold",
+         "Selling or Exchanging Old Gold in India - What You'll Actually Get | MyGoldRates",
+         "How selling old gold works in India: purity testing, the deductions "
+         "jewellers make, buyback vs exchange, and how to get the most for it.",
+         "Selling or Exchanging Old Gold: What You'll Actually Get",
+         f"""
+  <p>Almost every Indian household has old gold — a dated design, a broken chain,
+  inherited pieces no one wears. Turning it into cash or a new ornament is common,
+  but the amount you walk away with is often lower than people expect. Knowing how
+  jewellers value old gold lets you judge a fair offer from a poor one.</p>
+
+  <h2>Step 1: purity is tested</h2>
+  <p>The first thing any buyer does is establish how pure your gold actually is,
+  because you are paid for the <em>gold content</em>, not the gross weight. The
+  common methods are:</p>
+  <ul>
+    <li><strong>Karat-meter / XRF machine</strong> — a non-destructive X-ray scan
+    that reads purity in seconds. The fairest and most transparent method; ask for
+    it.</li>
+    <li><strong>Touchstone test</strong> — rubbing the piece on a stone and
+    applying acid. Cheap but approximate, and open to being lowballed.</li>
+    <li><strong>Fire assay</strong> — the most accurate, but destructive; used
+    mainly for large quantities.</li>
+  </ul>
+  <p>If your jewellery is BIS-hallmarked, its purity is already certified — see
+  <a href="{SITE_URL}/learn/gold-hallmarking">gold hallmarking &amp; HUID</a> —
+  which strengthens your position considerably.</p>
+
+  <h2>Step 2: the deductions</h2>
+  <p>This is where the surprise usually lands. When you bought the jewellery you
+  paid the gold value <em>plus</em> making charges plus GST. When you sell it
+  back, you are paid for the gold alone:</p>
+  <ul>
+    <li><strong>Making charges are not refunded.</strong> The 8–25% you paid for
+    craftsmanship is gone — the buyer only values the metal.</li>
+    <li><strong>Purity deduction.</strong> You are paid on the assessed purity. A
+    piece sold as "22K" that tests at 20K is paid at the lower figure.</li>
+    <li><strong>Some jewellers apply a further "wastage" or refining cut</strong>
+    of a few percent. A fair, hallmark-based buyer should not need to.</li>
+  </ul>
+  <p>As a rule of thumb, expect roughly the pure-gold value of the piece at
+  today's rate, minus a small handling cut. Check what that gold value is first on
+  our <a href="{SITE_URL}/">live rate page</a> so you can do the maths before you
+  walk in.</p>
+
+  <h2>Buyback vs exchange vs selling for cash</h2>
+  <ul>
+    <li><strong>Exchanging for new jewellery</strong> usually gives the best rate
+    on your old gold — jewellers are generous on exchange because they recover it
+    on the making charge of the new piece. Best if you were going to buy anyway.</li>
+    <li><strong>The original jeweller's buyback scheme</strong> may offer better
+    terms if you kept the bill, sometimes refunding part of the making charge.</li>
+    <li><strong>Selling for cash</strong> at a third-party buyer gives you money
+    but typically the lowest figure after their margin.</li>
+  </ul>
+
+  <h2>How to get the most for it</h2>
+  <ul>
+    <li>Insist on a <strong>machine (XRF) purity test you can watch</strong>.</li>
+    <li><strong>Carry the original bill</strong> and any hallmark certificate.</li>
+    <li><strong>Know the day's gold value of your piece</strong> before you go.</li>
+    <li><strong>Get two or three offers</strong> — they vary more than you expect.</li>
+    <li>Be wary of anyone who weighs with stones still set, or who won't show the
+    purity reading.</li>
+  </ul>
+  <p>Old gold is worth real money, but it is worth the <em>metal</em>, not what
+  you originally paid. Go in knowing the gold value and the deductions, and a fair
+  deal is easy to recognise. This is general information, not financial advice.</p>"""),
+
+        ("gst-on-gold",
+         "GST on Gold in India - 3% + Making Charges Explained | MyGoldRates",
+         "How GST on gold works in India: 3% on the gold value and 5% on making "
+         "charges, with a worked example of a real jewellery bill.",
+         "GST on Gold in India, Explained",
+         f"""
+  <p>When you buy gold jewellery in India, the price on the rate board is only
+  part of what you pay. On top of the metal and the making charge sits GST, and
+  because it applies to two things at two different rates, many buyers are unsure
+  what their final bill should look like. Here is exactly how it adds up.</p>
+
+  <h2>The two GST components</h2>
+  <ul>
+    <li><strong>3% GST on the value of the gold.</strong> This applies to the
+    metal itself — the per-gram rate multiplied by the weight.</li>
+    <li><strong>5% GST on the making charges.</strong> The labour/craftsmanship
+    component is taxed separately, at a higher rate.</li>
+  </ul>
+  <p>Both appear on a proper tax invoice. A jeweller who quotes "all inclusive"
+  without a GST breakup is worth a second look — a clear bill should show the gold
+  value, the making charge, and the GST on each.</p>
+
+  <h2>A worked example</h2>
+  <p>Say you buy a 20-gram 22K necklace, with the 22K rate at ₹11,350 per gram and
+  making charges of 12%.</p>
+  <ul>
+    <li>Gold value: 20 g × ₹11,350 = <strong>₹2,27,000</strong></li>
+    <li>Making charges (12%): <strong>₹27,240</strong></li>
+    <li>GST on gold (3% of ₹2,27,000): <strong>₹6,810</strong></li>
+    <li>GST on making (5% of ₹27,240): <strong>₹1,362</strong></li>
+    <li><strong>Final bill: ₹2,62,412</strong></li>
+  </ul>
+  <p>So on this piece, GST adds about ₹8,170 — roughly 3.2% of the pre-tax total.
+  You can run your own numbers, including making charges, with our
+  <a href="{SITE_URL}/making-charges-calculator">making charges calculator</a>.</p>
+
+  <h2>GST on coins, bars and digital gold</h2>
+  <p>Investment-grade gold coins and bars attract the same <strong>3% GST</strong>
+  on value, and because their making charges are low (2–5%), the making-charge GST
+  is small. Digital gold purchases are also charged 3% GST at the time of buying.</p>
+
+  <h2>Exchanging old gold</h2>
+  <p>When you exchange old gold for new, GST is generally charged only on the
+  <em>difference</em> you top up in value, not on the full new piece — one reason
+  exchange can be efficient. See
+  <a href="{SITE_URL}/learn/selling-old-gold">selling or exchanging old gold</a>
+  for how the old piece is valued in the first place.</p>
+
+  <h2>Why it matters when comparing jewellers</h2>
+  <p>Because GST is a fixed percentage, the lever you actually control is the gold
+  rate and the making charge. A jeweller with a slightly lower per-gram rate and
+  lower making charges beats a pricier one at the same GST every time — which is
+  exactly what our <a href="{SITE_URL}/">live comparison</a> is built to show.
+  This article is general information and not tax or investment advice; always
+  go by the GST shown on your invoice.</p>"""),
+
+        ("digital-gold-vs-physical-gold",
+         "Digital Gold vs Physical Gold vs Gold ETF in India | MyGoldRates",
+         "Physical gold, digital gold, gold ETFs and sovereign gold bonds "
+         "compared for Indian buyers: cost, liquidity, safety and who each suits.",
+         "Digital Gold vs Physical Gold vs Gold ETFs",
+         f"""
+  <p>Gold used to mean one thing: jewellery, coins or bars you kept at home or in
+  a locker. Today an Indian buyer has four very different ways to own it, and the
+  right one depends on <em>why</em> you are buying. Here is how they compare.</p>
+
+  <h2>Physical gold (jewellery, coins, bars)</h2>
+  <p><strong>Best for:</strong> wearing, gifting, tradition. <strong>Watch out
+  for:</strong> making charges and storage.</p>
+  <p>You can see and hold it, and jewellery has cultural and personal value no
+  screen can match. But jewellery carries making charges of 8–25% that you do not
+  recover on resale, and you take on storage and security. For pure investment,
+  plain coins and bars (making charges 2–5%) are far more efficient than ornate
+  jewellery — see <a href="{SITE_URL}/learn/making-charges-explained">making
+  charges explained</a>.</p>
+
+  <h2>Digital gold</h2>
+  <p><strong>Best for:</strong> small, regular buying. <strong>Watch out for:</strong>
+  platform spreads and no regulator.</p>
+  <p>Apps let you buy gold from as little as ₹1, backed by physical metal held in a
+  vault, and convert to coins later. It is convenient for building up gradually,
+  but there is a buy–sell spread, a 3% GST on purchase, and the segment is not yet
+  overseen by a single financial regulator, so the provider's credibility matters.</p>
+
+  <h2>Gold ETFs and gold mutual funds</h2>
+  <p><strong>Best for:</strong> investors with a demat/mutual-fund account.
+  <strong>Watch out for:</strong> a small annual fee.</p>
+  <p>A gold ETF is a stock-exchange-listed unit that tracks the gold price; a gold
+  fund invests in such ETFs and needs no demat account. Both are regulated by
+  SEBI, are highly liquid, and carry no making charge — you pay a small annual
+  expense ratio instead. These are the cleanest way to hold gold purely as an
+  investment, though they give you nothing to wear or gift.</p>
+
+  <h2>Sovereign Gold Bonds (SGBs)</h2>
+  <p><strong>Best for:</strong> long-term investors, when a new issue is open.</p>
+  <p>SGBs are government securities denominated in grams of gold. They track the
+  gold price, pay a small fixed interest on top, and — held to their 8-year
+  maturity — their capital gains are exempt from tax, which no other form offers.
+  The trade-off is a long lock-in (early exit is via the exchange at market price),
+  and new issuance depends on the government announcing tranches, so one may not
+  always be open.</p>
+
+  <h2>Which should you choose?</h2>
+  <ul>
+    <li><strong>Buying to wear or gift</strong> → physical jewellery, accepting the
+    making charge as the cost of the craftsmanship.</li>
+    <li><strong>Building savings in small steps</strong> → digital gold or a gold
+    SIP into an ETF/fund.</li>
+    <li><strong>Pure, low-cost, liquid investment</strong> → a gold ETF or fund.</li>
+    <li><strong>Long horizon and tax efficiency</strong> → an SGB when a tranche is
+    open.</li>
+  </ul>
+  <p>Many people hold a mix. Whatever the form, the underlying price is the same
+  national gold rate you can <a href="{SITE_URL}/">track here</a>. This article is
+  general information, not investment advice — consider your own goals or a
+  qualified adviser before investing.</p>"""),
     ]
 
 
