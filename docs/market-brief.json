@@ -1034,7 +1034,7 @@
   "2026-11-30": {
    "date": "2026-11-30",
    "paragraphs": [
-    "International gold is at $3,679 an ounce (+0.29% since 29 Nov), the rupee at ₹93.15 to the dollar (weaker by 0.23%), and the Indian jeweller board median at ₹12,813/g for 24K (+0.21%). In rupee terms the move came mostly from the world gold price (+0.29% gold, +0.23% USD/INR).",
+    "International gold is at $3,682 an ounce (+0.37% since 29 Nov), the rupee at ₹93.15 to the dollar (weaker by 0.23%), and the Indian jeweller board median at ₹12,813/g for 24K (+0.21%). In rupee terms the move came mostly from the world gold price (+0.37% gold, +0.23% USD/INR).",
     "What the world's gold news is about today: Records and profit-taking (3 headlines), US interest rates (2 headlines), Geopolitics and safe-haven buying (2 headlines), Investment flows (ETFs) (1 headline).",
     "<strong>Records and profit-taking.</strong> Big moves feed on themselves for a while, and sharp rallies attract profit-taking. In the news: <a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QeG1pTjNacDBOdnlfRmg2aE05bDkweU1qdnF2R3VjaWFDaHo1M3JkY3JidVJaSUhtUGdVVXNmUEtxSmlYdEFLSXJSZ2ZISEhIeUdJ?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Why Gold Prices Skyrocketed: Uncovering the Key Reasons Behind the Recent Surge</a> (eu.36kr.com); <a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2RnSE9qaTliNWU5ajN6Yk9NTUxZQkxCeWMwNTRaRjkxUkF2RVYtd2wwaktIcEJZdElrVDBlRld4cmk1YkZ5aWo0Sno3ajJDRUhXVFlIaFRudGxSaWNGS2JWM1BLYU1qR1o2MXkxUE1HUXQyOVlBM3h1NElsQm16YzRaLVNubTlhSGNZUHFyY2tMczA3WkoycXF4QXlxMTV6OUdDTEctbw?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Record Gold Prices Are Fueling Deadly Disease Outbreaks</a> (The New York Times).",
     "<strong>US interest rates.</strong> Gold pays no interest, so expectations of lower US rates tend to support it and higher rates tend to weigh on it. In the news: <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzFhNDRkbURMUVp5Q2Jtb2NsZXl3SnZ0VzRZOWZVNnRYczRWY1RmMFl0V3BTUVg5NDF0czNsdmxSWGZsOFUxOEhWdFZhS0FEYjFLRHFScUVxalp1NWUxSW5KX0xUaG16VDUySHVWcXRNM2tKOEszWjFWbE1yWENtc19oWEZiUTFHX1ZzYTlRQWYtend4S0pMZ1JOclpXcm81Wnc?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold price heads for third monthly fall as Fed hike bets swamp war fears</a> (Startup Fortune); <a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMlJ3aGFLeFJsOGNDelJnejk5TXRzMTB2U3pVTlZfa213NmxYNjVhNU1hLXZUeXJIUEhyTWVwR1RzTHZNSVE0aXdIakp6S3Vfcm9STHlNRWN6TGJIN3NDb1hDb3ZoS1JlZlZuUDZidVE1MWVrUnFzR0k0elh3ZVVSaFdoWUpkeEY1MkY2S1ZJTUpxcnN0WmNxaEI0czlfX2YwMEpsT0JiNHdHREdLTDBrVXBVaGI0NHZWd3ltejBDQ1dhdXFuNnRCLTRGT2YtZzdiMXBlSXVoNjR4bFBOR1RqRVdDMlR2NnBLcDJXa2tmSjd2Y1hYbTJQQ1NuNmlPZ9IBgwJBVV95cUxPemN3Q3ZPQ0JDbVFGdlEwMUpWeExScFU2bnNMRmZMMGtnN2VGNFZRMXB4QnN3M202akNlLTd2RXo5R0toX1RKZm4wY1c4QlFyOEVlc3l1OEd1MGpNWmVjbVNCbk5HaHRxeEQwZDVZMjVzV1lRMklPaHJ6ZWloRmZNRWxRZVFzNHVjODgzSUdYZmEzNjlUcTlBeVgyNnRHUHlELTRPazdQUURMbzk3VDlIWGd5NEl3ZE93MXBnV1IycHJORldrYVRRdzRHQ1VJWXN0ejFJMUE3R0dhWktDRDkzTDNkeXhXWGlPcWpZeWVnM0J6VXAxVWN3VzZJS2dEZU9QMDZZ?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week</a> (The Times of India).",
@@ -1044,10 +1044,10 @@
    ],
    "snap": {
     "board24": 12812.73,
-    "gold_usd": 3679.199951,
+    "gold_usd": 3681.949951,
     "usdinr": 93.154575
    },
-   "summary": "gold +0.3%, news led by records and profit-taking",
+   "summary": "gold +0.4%, news led by records and profit-taking",
    "themes": {
     "investment": 1,
     "momentum": 3,
