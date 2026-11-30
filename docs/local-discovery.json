@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T11:55:22.176260+00:00",
+ "generated_at": "2026-11-30T12:58:13.974980+00:00",
  "candidates": 66,
  "verified": 4,
  "promoted_inactive": 0,
@@ -238,14 +238,14 @@
    "verdict": "dead",
    "note": "nothing resolved on any path",
    "tried": [
-    "/: SSLError",
-    "/in/pan-india/en/live-gold-rate.html: SSLError",
-    "/gold-rate-today/: SSLError",
-    "/gold-rate-today: SSLError",
+    "/: ConnectionError",
+    "/in/pan-india/en/live-gold-rate.html: ConnectionError",
+    "/gold-rate-today/: ConnectionError",
+    "/gold-rate-today: ConnectionError",
     "/gold-rate: SSLError",
-    "/goldrate: SSLError",
+    "/goldrate: ConnectionError",
     "/goldprice: SSLError",
-    "/gold-rate.html: SSLError"
+    "/gold-rate.html: ConnectionError"
    ],
    "may_work_with_render": false
   },
@@ -257,12 +257,12 @@
    "verdict": "dead",
    "note": "nothing resolved on any path",
    "tried": [
-    "/: SSLError",
+    "/: ConnectionError",
     "/in/pan-india/en/live-gold-rate.html: SSLError",
     "/gold-rate-today/: SSLError",
     "/gold-rate-today: SSLError",
     "/gold-rate: SSLError",
-    "/goldrate: SSLError",
+    "/goldrate: ConnectionError",
     "/goldprice: SSLError",
     "/gold-rate.html: SSLError"
    ],
@@ -277,13 +277,13 @@
    "note": "responded but no purity-labelled rate found",
    "tried": [
     "/: no values",
-    "/in/pan-india/en/live-gold-rate.html: no values",
-    "/gold-rate-today/: no values",
-    "/gold-rate-today: no values",
-    "/gold-rate: no values",
-    "/goldrate: no values",
-    "/goldprice: no values",
-    "/gold-rate.html: no values"
+    "/in/pan-india/en/live-gold-rate.html: 404",
+    "/gold-rate-today/: 404",
+    "/gold-rate-today: 404",
+    "/gold-rate: 404",
+    "/goldrate: 404",
+    "/goldprice: 404",
+    "/gold-rate.html: 404"
    ],
    "may_work_with_render": true
   },
@@ -468,7 +468,7 @@
    "purities": [
     "18K"
    ],
-   "canonical_24k": 22500.27,
+   "canonical_24k": 22624.2,
    "slug": "anjali-jewellers",
    "verdict": "verified",
    "note": "read 1 purity/purities via proximity"
@@ -503,7 +503,7 @@
     "18K",
     "22K"
    ],
-   "canonical_24k": 17203.64,
+   "canonical_24k": 17176.36,
    "slug": "shyam-sundar-co-jewellers",
    "verdict": "suspect",
    "note": "purity ratios inconsistent (22K/18K ratio off) - looks like retail or making-inclusive pricing, not a per-gram metal rate"
@@ -554,14 +554,14 @@
    "verdict": "dead",
    "note": "nothing resolved on any path",
    "tried": [
-    "/: soft-404",
-    "/in/pan-india/en/live-gold-rate.html: soft-404",
-    "/gold-rate-today/: soft-404",
-    "/gold-rate-today: soft-404",
-    "/gold-rate: soft-404",
-    "/goldrate: soft-404",
-    "/goldprice: soft-404",
-    "/gold-rate.html: soft-404"
+    "/: ConnectionError",
+    "/in/pan-india/en/live-gold-rate.html: ConnectionError",
+    "/gold-rate-today/: ConnectionError",
+    "/gold-rate-today: ConnectionError",
+    "/gold-rate: ConnectionError",
+    "/goldrate: ConnectionError",
+    "/goldprice: ConnectionError",
+    "/gold-rate.html: ConnectionError"
    ],
    "may_work_with_render": false
   },
@@ -782,7 +782,7 @@
    "verdict": "dead",
    "note": "nothing resolved on any path",
    "tried": [
-    "/: SSLError",
+    "/: ConnectionError",
     "/in/pan-india/en/live-gold-rate.html: 404",
     "/gold-rate-today/: 404",
     "/gold-rate-today: 404",
@@ -860,10 +860,10 @@
    "tried": [
     "/: no values",
     "/in/pan-india/en/live-gold-rate.html: SSLError",
-    "/gold-rate-today/: SSLError",
+    "/gold-rate-today/: no values",
     "/gold-rate-today: no values",
-    "/gold-rate: no values",
-    "/goldrate: SSLError",
+    "/gold-rate: soft-404",
+    "/goldrate: soft-404",
     "/goldprice: no values",
     "/gold-rate.html: no values"
    ],
@@ -878,12 +878,12 @@
    "note": "nothing resolved on any path",
    "tried": [
     "/: SSLError",
-    "/in/pan-india/en/live-gold-rate.html: SSLError",
+    "/in/pan-india/en/live-gold-rate.html: ConnectionError",
     "/gold-rate-today/: SSLError",
-    "/gold-rate-today: SSLError",
+    "/gold-rate-today: ConnectionError",
     "/gold-rate: SSLError",
     "/goldrate: SSLError",
-    "/goldprice: SSLError",
+    "/goldprice: ConnectionError",
     "/gold-rate.html: SSLError"
    ],
    "may_work_with_render": false
@@ -1088,7 +1088,7 @@
    "purities": [
     "22K"
    ],
-   "canonical_24k": 12741.82,
+   "canonical_24k": 13036.36,
    "slug": "swarn-jewellers",
    "verdict": "verified",
    "note": "read 1 purity/purities via karatunit"
