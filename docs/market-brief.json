@@ -1034,7 +1034,7 @@
   "2026-11-30": {
    "date": "2026-11-30",
    "paragraphs": [
-    "International gold is at $3,672 an ounce (+0.09% since 29 Nov), the rupee at ₹93.15 to the dollar (weaker by 0.23%), and the Indian jeweller board median at ₹12,704/g for 24K (-0.64%). In rupee terms the move came mostly from the rupee (+0.09% gold, +0.23% USD/INR).",
+    "International gold is at $3,662 an ounce (-0.19% since 29 Nov), the rupee at ₹93.15 to the dollar (weaker by 0.23%), and the Indian jeweller board median at ₹12,704/g for 24K (-0.64%). In rupee terms the move came mostly from the rupee (-0.19% gold, +0.23% USD/INR).",
     "What the world's gold news is about today: US interest rates (3 headlines), Geopolitics and safe-haven buying (3 headlines), Records and profit-taking (3 headlines), Investment flows (ETFs) (1 headline).",
     "<strong>US interest rates.</strong> Gold pays no interest, so expectations of lower US rates tend to support it and higher rates tend to weigh on it. In the news: <a href=\"https://news.google.com/rss/articles/CBMijgJBVV95cUxOQXN3Uk9yYWRiNDJFcHRyM1pORVdINzJVLUZRczk5MDZEN0xJWFpxV3Q0ZV9LNEJCUmtMMElnNFRFYnlweC1rbHNRYlRaRHpnRXk0TWJ2RU4xTTdONFFvNmVsekwxQlExbzctcko1cnhIem9rV3Y2cmFHeTlrNVFkeGR5c2lUeUFHUFhfWEYtNkRQUUNjazd4eVBhY2VndHcyWEpkVkVUNEVSR09WSWJ6US1FRjJTRTNfZkFVTWxnT01XT3NPMFRncVhtOGFxZmlLT3FiTUdHZlkzclRzMTBHbndoNWhsWWU5eldLeUJDNUowcTFrMG5NU2Ntcm9ieUQ4eGZWeEs0ajZKNHU4SlE?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold prices today, Monday, November 30, 2026: Gold prices finally post weekly gain despite expected Fed plans</a> (Yahoo Finance); <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzRXaEw1Rk85NmNkdUdVYTV0MENpMTV5NE85d29DNk5QN0UxcFdJelp6VHpyZnFIbWdjSURGNllJSS1YVWFnY0lSRG9tYm1FMGpPS25IbjRON3NRQk1wWUUwZk9oNkVld2ZNdHRMcExxV0E0aUlwNUVaNTkwLVFsQlNMVy1ndFRmcE01WUgzZ1R6Ui1fOWhBNk5aenk0SDJfY3ZCckc4M05LaVNUT2M0QnNzYw?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold Price Forecast: Why I Remain Bearish as Fed Hike Bets Rise</a> (FXEmpire).",
     "<strong>Geopolitics and safe-haven buying.</strong> Uncertainty sends investors to gold as a store of value. In the news: <a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNYXpOeWl0REZaNE92MEpteTZPNU5FWUFsNlNtWDNmZk9TUXFoNnhJNUpoRzNSVVMwY2FOTkRGOE43d21ra2VFY3IzcGxtd0poVjRoclpuaVM0d3BaZGZKd0FiNHZSZ2FkcndvZS1yOHhwM2JKdEdRN291VFJlTVlFRGpQVF9UWkJPclJDaUlDbXVZOC1hYWMzS1lKV09yUUJvWGc4SkJMTzljdUloalRQRVZsZk1yWEHSAcsBQVVfeXFMTWltUTk0WnhYYUVJUC1UN21zZGpzNnFFRHFzcnpBOFVWSkg0OF9VTHZHaEdwOExsSXhZM3FZa1NmVWFEdmVDd0tVOU15aUJXeFMxZ1ZlcXhaTlZqR2Z3eW5uWEFiU3IzTW9pX1kwTFFuMFl5NUk0ZUljTEhwbmVkZGFpbF9MT3ZqaTlRVWhXcUdhR0NzU1RJV01qZDN0a2VYMl84UWZZN2VqSlMyWXVqTEdJTGVpUThuN1VNVGp6WUEzRDVVbVF2SEM0bDQ?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold prices are booming. An unexpected health crisis is growing with them</a> (Cleveland.com); <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzFhNDRkbURMUVp5Q2Jtb2NsZXl3SnZ0VzRZOWZVNnRYczRWY1RmMFl0V3BTUVg5NDF0czNsdmxSWGZsOFUxOEhWdFZhS0FEYjFLRHFScUVxalp1NWUxSW5KX0xUaG16VDUySHVWcXRNM2tKOEszWjFWbE1yWENtc19oWEZiUTFHX1ZzYTlRQWYtend4S0pMZ1JOclpXcm81Wnc?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold price heads for third monthly fall as Fed hike bets swamp war fears</a> (Startup Fortune).",
@@ -1044,10 +1044,10 @@
    ],
    "snap": {
     "board24": 12703.64,
-    "gold_usd": 3671.820068,
+    "gold_usd": 3661.699951,
     "usdinr": 93.154575
    },
-   "summary": "gold +0.1%, news led by us interest rates",
+   "summary": "gold -0.2%, news led by us interest rates",
    "themes": {
     "investment": 1,
     "momentum": 3,
