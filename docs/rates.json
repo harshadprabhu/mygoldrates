@@ -3,14 +3,14 @@
   "source_url": "https://mygoldrates.com",
   "description": "Daily gold rate today in India, compared across major jewellers. Per gram, Indian Rupees, pre-GST.",
   "date": "2026-12-01",
-  "last_updated": "2026-12-01T08:52:13.337069+05:30",
+  "last_updated": "2026-12-01T09:16:33.172059+05:30",
   "currency": "INR",
   "unit": "per gram",
   "gst": "excluded (pre-GST); add 3% for billed price",
   "median_rate_per_gram_inr": {
-    "24k": 12744.55,
-    "22k": 11682.5,
-    "18k": 9558.41
+    "24k": 12724.09,
+    "22k": 11663.75,
+    "18k": 9543.07
   },
   "lowest_24k": {
     "jeweller": "Senco Gold",
@@ -22,18 +22,18 @@
     {
       "contract": "GOLD",
       "expiry": "04DEC2026",
-      "price_per_10g_inr": 124220.0,
-      "change_pct": 0.18
+      "price_per_10g_inr": 123246.0,
+      "change_pct": -0.61
     },
     {
       "contract": "GOLDM",
       "expiry": "04DEC2026",
-      "price_per_10g_inr": 123900.0,
-      "change_pct": -0.88
+      "price_per_10g_inr": 123180.0,
+      "change_pct": -0.54
     }
   ],
   "full_comparison": "https://mygoldrates.com/compare-jewellers-gold-rate",
-  "jeweller_count": 33,
+  "jeweller_count": 34,
   "city_pages": [
     "https://mygoldrates.com/gold-rate-today-in-mumbai",
     "https://mygoldrates.com/gold-rate-today-in-delhi",
