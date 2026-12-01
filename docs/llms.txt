@@ -6,13 +6,13 @@
 > every day. All rates are per gram in Indian Rupees (INR), pre-GST.
 
 ## Today's gold rate in India (01 December 2026)
-- 24K (999) median: ₹12,724 per gram (pre-GST)
-- 22K (916) median: ₹11,664 per gram (pre-GST)
-- 18K (750) median: ₹9,543 per gram (pre-GST)
-- Lowest 24K today: ₹12,673 per gram at Senco Gold
+- 24K (999) median: ₹12,704 per gram (pre-GST)
+- 22K (916) median: ₹11,645 per gram (pre-GST)
+- 18K (750) median: ₹9,528 per gram (pre-GST)
+- Lowest 24K today: ₹12,600 per gram at Joyalukkas
 - IBJA 24K (999) reference: ₹12,513 per gram (pre-GST)
-- MCX gold futures (04DEC2026): ₹1,23,051 per 10g (995), -0.76%
-- Last updated: 2026-12-01T09:46:26.699237+05:30
+- MCX gold futures (04DEC2026): ₹1,23,529 per 10g (995), -0.38%
+- Last updated: 2026-12-01T10:17:40.228946+05:30
 
 ## Key pages
 - Home: today's gold rate in India, live 24K/22K/18K per-gram rates from 34 jewellers lowest-first, with a GST toggle, MCX futures, the IBJA reference, spot gold and silver and this week's economic calendar: https://mygoldrates.com/
