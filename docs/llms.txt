@@ -11,8 +11,8 @@
 - 18K (750) median: ₹9,450 per gram (pre-GST)
 - Lowest 24K today: ₹12,569 per gram at Senco Gold
 - IBJA 24K (999) reference: ₹12,401 per gram (pre-GST)
-- MCX gold futures (04DEC2026): ₹1,24,588 per 10g (995), +0.47%
-- Last updated: 2026-12-01T16:13:59.880902+05:30
+- MCX gold futures (04DEC2026): ₹1,24,694 per 10g (995), +0.56%
+- Last updated: 2026-12-01T16:43:12.209351+05:30
 
 ## Key pages
 - Home: today's gold rate in India, live 24K/22K/18K per-gram rates from 33 jewellers lowest-first, with a GST toggle, MCX futures, the IBJA reference, spot gold and silver and this week's economic calendar: https://mygoldrates.com/
