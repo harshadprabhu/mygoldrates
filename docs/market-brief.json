@@ -1082,7 +1082,7 @@
   "2026-12-02": {
    "date": "2026-12-02",
    "paragraphs": [
-    "International gold is at $3,616 an ounce (+0.15% since 01 Dec), the rupee at ₹92.59 to the dollar (weaker by 0.23%), and the Indian jeweller board median at ₹12,535/g for 24K (-1.54%). In rupee terms the move came mostly from the rupee (+0.15% gold, +0.23% USD/INR).",
+    "International gold is at $3,626 an ounce (+0.41% since 01 Dec), the rupee at ₹92.59 to the dollar (weaker by 0.23%), and the Indian jeweller board median at ₹12,578/g for 24K (-1.20%). In rupee terms the move came mostly from the world gold price (+0.41% gold, +0.23% USD/INR).",
     "What the world's gold news is about today: US interest rates (9 headlines), The US dollar (3 headlines), Records and profit-taking (2 headlines), Investment flows (ETFs) (1 headline).",
     "<strong>US interest rates.</strong> Gold pays no interest, so expectations of lower US rates tend to support it and higher rates tend to weigh on it. In the news: <a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnA5WFdaTF9jN3ZrLWNtZ3dBQnFVcGJSaW9PRXp3OGxnU3p1djQ2RlVGMUcxbnpOWmJkV2pQV2wxNzJXaGF4RXgyNkF2SVkwQ0t1ZHFpUi1iYmVzamQ4c0pfZi1ZLTZ0d3lJUTJlUzUxNnVtdjNMWlNSY0N2TFlaOFZDelBPcU9CYW5XcExWRmlvNGtUQXNHOVpGNEg2Q1dvdEFUS0I2ZHdwSWZEdVVsTzFyRUtBNk5Y?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb</a> (FXEmpire); <a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0ZBQUxCZDJFMjBQMS1Xa0E5aVUxZmNJQTBBZWtqZ3QxQ1dEbTFqemZXNE9Ka0RNaVBUaDlMQjhySEExUU5WU2ZneUUwZUctQktEX3IySExnU3J4YmwzZ2YzWFJ1MVVDUDRmVnd6VVVwcERjNFRJTktHd2hDVVJJZzAwTVViekpuVkpXQ2s0M3ZLTmEyWXZNc2lCdXRHSUxmNTA5SE4xcw?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold price buckles as 10-year Treasury yields top 5%, NFP looms</a> (FXStreet).",
     "<strong>The US dollar.</strong> Gold is priced in dollars: a stronger dollar usually pushes it down, a weaker one lifts it. In the news: <a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnA5WFdaTF9jN3ZrLWNtZ3dBQnFVcGJSaW9PRXp3OGxnU3p1djQ2RlVGMUcxbnpOWmJkV2pQV2wxNzJXaGF4RXgyNkF2SVkwQ0t1ZHFpUi1iYmVzamQ4c0pfZi1ZLTZ0d3lJUTJlUzUxNnVtdjNMWlNSY0N2TFlaOFZDelBPcU9CYW5XcExWRmlvNGtUQXNHOVpGNEg2Q1dvdEFUS0I2ZHdwSWZEdVVsTzFyRUtBNk5Y?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb</a> (FXEmpire); <a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRDJVWkp1YWRfdk1FSVh0TFJRRzM3ZE1KblRsY0xiQk9LbUVCdEpHUTI2dnZfV3VOdjU5S3JlY2hqUENCWW9PVGdNUnlzT0ZRTC12azNSQnFKcnlqdlBtSDFmMUpNUXhLWU5rVnNZajJuWXdYMDNnS0wtZzPSAYIBQVVfeXFMT0ZmanJnNlczZnZOcWpGVmJiTWN1b0hrb0gyenNZRGo0Y1dpS0I0dVIyYlFKbjdMSmdaNlMtd2NJLXRLRTRHYXhFNkdJb1JkUVFqRS1IVWpMMHQ4cFE0V0ltSDJVVHR3NjZ6cE10ak15MmMwall0UFgyMlBTdXBObEpJdw?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold drops as dollar firms; U.S. jobs data in focus</a> (CNBC).",
@@ -1091,11 +1091,11 @@
     "For buyers: the gap between the cheapest and dearest jeweller on our board is ₹530/g today, and making charges usually differ by more than a day's price move. Compare the <a href=\"https://mygoldrates.com/\">live rates</a> and the <a href=\"https://mygoldrates.com/making-charges-comparison\">making charges</a> before you buy."
    ],
    "snap": {
-    "board24": 12534.55,
-    "gold_usd": 3616.48999,
+    "board24": 12578.0,
+    "gold_usd": 3625.929932,
     "usdinr": 92.593225
    },
-   "summary": "gold +0.1%, news led by us interest rates",
+   "summary": "gold +0.4%, news led by us interest rates",
    "themes": {
     "dollar": 3,
     "investment": 1,
