@@ -201,6 +201,13 @@ td.path .tx{color:var(--accent)}
       <div id="refTop"></div>
     </div>
 
+    <div class="card">
+      <div class="chd"><h2>Share landings</h2><span class="hint">visits from tagged share links (e.g. the WhatsApp button) in this range</span></div>
+      <div class="kpis small" id="shareKpis"></div>
+      <div id="t_shares"></div>
+      <div class="note">Counted from when share links began carrying a &ldquo;?via=&rdquo; tag (3 Dec 2026); a WhatsApp-shared visit shows here even though it arrives with no referrer.</div>
+    </div>
+
     <div class="grid3 row">
       <div class="card"><div class="chd"><h2>Traffic sources</h2><span class="hint">tap a row to filter</span></div><div id="t_sources"></div></div>
       <div class="card"><div class="chd"><h2>Sections</h2><span class="hint">tap a row to filter</span></div><div id="t_groups"></div></div>
@@ -849,6 +856,16 @@ td.path .tx{color:var(--accent)}
     barTable($('t_refs'),(d.referrers||[]).map(function(r){
       return {label:r.name,sub:r.source||'',value:r.views,f:r.source?'source':'',v:r.source};}),
       {h:'Website',h1:'Views',empty:'No other website sent visitors in this range.'});
+    // Share landings: visits tagged with ?via=… arrive with a synthetic
+    // "<platform>.share" referrer, so they show here even when the browser
+    // dropped the real referrer (the WhatsApp case).
+    var SHARE_NAMES={whatsapp:'WhatsApp',telegram:'Telegram',facebook:'Facebook',x:'X',copy:'Copied link'};
+    var shr=(d.referrers||[]).filter(function(r){return /\.share$/.test(String(r.name||''));})
+      .map(function(r){return {label:(function(k){return SHARE_NAMES[k]||k;})(String(r.name).replace(/\.share$/,'')),value:r.views};})
+      .sort(function(a,b){return b.value-a.value;});
+    var shrTotal=shr.reduce(function(a,b){return a+(+b.value||0);},0);
+    $('shareKpis').innerHTML=tiles([['Share landings',shrTotal],['Share sources',shr.length]]);
+    barTable($('t_shares'),shr,{h:'Shared via',h1:'Landings',empty:'No shared-link visits in this range yet.'});
     renderFunnel(d);
     renderBot(d);
     barTable($('t_signups'),(d.signup_methods||[]).map(function(r){
