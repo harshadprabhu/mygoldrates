@@ -5332,7 +5332,7 @@ document.getElementById('mkGo').addEventListener('click',function(){
         _sh24 = round(min(_share_c24)) if _share_c24 else round(med["24K"])
         _sh22 = round(_sh24 * 22 / 24)
         _wa_text = ("\U0001F4CA Gold rate today in India (" + display_date + ")\n"
-                    "24K: ₹" + inr(_sh24) + "/g  ·  22K: ₹" + inr(_sh22) + "/g\n"
+                    "24K: " + inr(_sh24) + "/g  ·  22K: " + inr(_sh22) + "/g\n"
                     "(lowest across 14+ jewellers, pre-GST)\n\n"
                     "Compare live & find the cheapest \U0001F449 " + SITE_URL)
         _wa_href = "https://wa.me/?text=" + _urlp.quote(_wa_text)
