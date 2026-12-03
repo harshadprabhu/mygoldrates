@@ -529,8 +529,15 @@ def analytics_snippet(supabase_url, anon_key):
         # short side is under 600px is a phone, other touch screens tablets.
         'var DEV;try{var sw=Math.min(screen.width,screen.height);'
         'DEV=matchMedia("(pointer:coarse)").matches?(sw<600?"mobile":"tablet"):"desktop";}catch(e){}'
+        # A landing from a tagged share link (?via=whatsapp) carries no real
+        # referrer - the WhatsApp/app-to-browser hop drops it, so these visits
+        # would otherwise hide inside "(direct)". When the tag is present we
+        # record a synthetic "<platform>.share" referrer, so a shared-link
+        # landing is attributable in the dashboard (raw referrers) rather than
+        # lost. Real referrers are untouched.
+        'var VIA=(location.search.match(/[?&]via=([a-z0-9_-]{2,20})/i)||[])[1];'
         'send("page_views",{page:location.pathname,'
-        'referrer:document.referrer||null,session_id:SID,'
+        'referrer:(VIA?("https://"+VIA.toLowerCase()+".share/"):(document.referrer||null)),session_id:SID,'
         'host:location.hostname,device:DEV});'
         '})();</script>\n')
 
@@ -5334,7 +5341,7 @@ document.getElementById('mkGo').addEventListener('click',function(){
         _wa_text = ("\U0001F4CA Gold rate today in India (" + display_date + ")\n"
                     "24K: " + inr(_sh24) + "/g  ·  22K: " + inr(_sh22) + "/g\n"
                     "(lowest across 14+ jewellers, pre-GST)\n\n"
-                    "Compare live & find the cheapest \U0001F449 " + SITE_URL)
+                    "Compare live & find the cheapest \U0001F449 " + SITE_URL + "/?via=whatsapp")
         _wa_href = "https://wa.me/?text=" + _urlp.quote(_wa_text)
         replacements = [
             ("__WA_SHARE_HREF__", _wa_href),
@@ -9324,6 +9331,13 @@ td.path .tx{color:var(--accent)}
       <div id="refTop"></div>
     </div>
 
+    <div class="card">
+      <div class="chd"><h2>Share landings</h2><span class="hint">visits from tagged share links (e.g. the WhatsApp button) in this range</span></div>
+      <div class="kpis small" id="shareKpis"></div>
+      <div id="t_shares"></div>
+      <div class="note">Counted from when share links began carrying a &ldquo;?via=&rdquo; tag (3 Dec 2026); a WhatsApp-shared visit shows here even though it arrives with no referrer.</div>
+    </div>
+
     <div class="grid3 row">
       <div class="card"><div class="chd"><h2>Traffic sources</h2><span class="hint">tap a row to filter</span></div><div id="t_sources"></div></div>
       <div class="card"><div class="chd"><h2>Sections</h2><span class="hint">tap a row to filter</span></div><div id="t_groups"></div></div>
@@ -9972,6 +9986,16 @@ td.path .tx{color:var(--accent)}
     barTable($('t_refs'),(d.referrers||[]).map(function(r){
       return {label:r.name,sub:r.source||'',value:r.views,f:r.source?'source':'',v:r.source};}),
       {h:'Website',h1:'Views',empty:'No other website sent visitors in this range.'});
+    // Share landings: visits tagged with ?via=… arrive with a synthetic
+    // "<platform>.share" referrer, so they show here even when the browser
+    // dropped the real referrer (the WhatsApp case).
+    var SHARE_NAMES={whatsapp:'WhatsApp',telegram:'Telegram',facebook:'Facebook',x:'X',copy:'Copied link'};
+    var shr=(d.referrers||[]).filter(function(r){return /\.share$/.test(String(r.name||''));})
+      .map(function(r){return {label:(function(k){return SHARE_NAMES[k]||k;})(String(r.name).replace(/\.share$/,'')),value:r.views};})
+      .sort(function(a,b){return b.value-a.value;});
+    var shrTotal=shr.reduce(function(a,b){return a+(+b.value||0);},0);
+    $('shareKpis').innerHTML=tiles([['Share landings',shrTotal],['Share sources',shr.length]]);
+    barTable($('t_shares'),shr,{h:'Shared via',h1:'Landings',empty:'No shared-link visits in this range yet.'});
     renderFunnel(d);
     renderBot(d);
     barTable($('t_signups'),(d.signup_methods||[]).map(function(r){
