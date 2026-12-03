@@ -1106,7 +1106,7 @@
   "2026-12-03": {
    "date": "2026-12-03",
    "paragraphs": [
-    "International gold is at $3,733 an ounce (+2.43% since 02 Dec), the rupee at ₹93.08 to the dollar (weaker by 0.53%), and the Indian jeweller board median at ₹12,824/g for 24K (+1.21%). In rupee terms the move came mostly from the world gold price (+2.43% gold, +0.53% USD/INR).",
+    "International gold is at $3,725 an ounce (+2.21% since 02 Dec), the rupee at ₹93.08 to the dollar (weaker by 0.53%), and the Indian jeweller board median at ₹12,824/g for 24K (+1.21%). In rupee terms the move came mostly from the world gold price (+2.21% gold, +0.53% USD/INR).",
     "What the world's gold news is about today: Records and profit-taking (7 headlines), US interest rates (4 headlines), The US dollar (1 headline), Geopolitics and safe-haven buying (1 headline).",
     "<strong>Records and profit-taking.</strong> Big moves feed on themselves for a while, and sharp rallies attract profit-taking. In the news: <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHdVQ19PREV2WUUyNlR2TTBfM3hWbXhMTTNoSXRyMUJZNkJJMUdqd0Q5OHpiV1dGQ2xSWFVpVWpMaExpajFxZ3c3eGV4aHU4ZlBNYVdwMGJzNG1reE1oSnhoXy1OX0hvRmU2NTRCcTVxUW9pb3l3UDczeEZQUjhlVTY0dFhjUmZVVlVMVFVOVHBVLXg1ZW9pdWNCcXpfMHdxYkpnN3RKTmI2ZGRqRFNRbEtUSDcxN1BFVVdsS2FtUFpTWjQ?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">EXCLUSIVE: Indian lenders seek RBI relief as gold price slump strains borrowers, sources say</a> (Reuters); <a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxQMzJ0ajJVRVRuODE2dUhpZjVHeTRGYWdaWmRoTUw0Vjc4QjR1TGNaaXJ3ODA4ckRqbnJUVzV0bXpBVUd1N01vVXFHVllneXhJeHB5Vk5XUVJBaTRyTGRsangwRHdiUXhBYXV2SDQyamQ5VHhLYWctSVRCOWQ1ZlZlT05fZHFMWVR3NnlJdVJkS1FUQnpSTlBEbVBodWx2ZHVVb3VsVk1JMFFFYlB6T0ZHYnFlajVMczg2b1p2VjRpM2ZkR0Vsb053di1vZEo4T2Z0WjFVTnJJR0VhbWIxbV8tdEt0dWlRT0FBTUJIVTVBbk92QXIyTW5QaUowT2NPMEJHaDNzSXVISdIBjAJBVV95cUxNcm5CYnRtNDUydm5vdUZ0X2w4OW9lTW9mT2F6dFdzWGRXV1lmQThPOTdxRDJqMGpaQ2xFNE5Ocm04TXhYYnJkTUxua2htbXF2aWszYXRYamZCekJBdGtjdkl4ZWhRMjh2R3ZwajUxY2J0ZkdxbkxNcXpuXzZlcFJad0szYWEyRlgwX0tNamdNZ1pTVVlub3ZmNUYybmQ5T3B5SUpnYklhcjNLWHBoZ0F4X2VoM1hLMnozM0lvc0VYYmU3WnJtZG5Bd01zNkdoamY2YlBBSGVkLURnQllXWUNIdGlucjhPTXg2czhDMV9DT29wNXFoWm9zUklNNFNKck5HVVdUZF9iMVZSaVox?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold prices crash 21% since US-Iran war began: Why is safe-haven rally missing this time? Key factors explained</a> (Livemint).",
     "<strong>US interest rates.</strong> Gold pays no interest, so expectations of lower US rates tend to support it and higher rates tend to weigh on it. In the news: <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNZWZBZmJodFFZeGR3NEQzN0hhcHhOUVV0bUZFV3BwN0hlcVNLekxXREQwR0cwaHlvYWJRVGpZSkVnTzcwNndrb1BCckp4WVVmVXN3dGY3bHNJMFJpaW9kZXVfbjVXTERldUYyRFlYbU9sZmlOMjFoeUlUQS1LSjVNUklyeV9wMjdhOUhoZkh2X2lNTnUtVDRzX2FxZjlfNUZkUmZZMQ?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold Prices Ease as Investors Await US Employment Data and Assess Fed Rate Outlook</a> (Yahoo Finance); <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1KRFlXeW55R08tSDFVX0NiUkEwbHZTNUxZb251YVdwM3NtbkNBa1NXSGVUZ1gwdnFTcFNfVjczN1RSZnBYYVdiS1E2c08wT0VIWElXSG1TUm9fSmRFQXN4WWl1OUNiR3lmMURnT1M4VWhMelp3Rnc?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Global Gold Prices Jump $52/oz Despite Fed Rate Hike Expectations</a> (BigGo Finance).",
@@ -1116,10 +1116,10 @@
    ],
    "snap": {
     "board24": 12823.64,
-    "gold_usd": 3733.370117,
+    "gold_usd": 3725.23999,
     "usdinr": 93.08069
    },
-   "summary": "gold +2.4%, news led by records and profit-taking",
+   "summary": "gold +2.2%, news led by records and profit-taking",
    "themes": {
     "dollar": 1,
     "momentum": 7,
