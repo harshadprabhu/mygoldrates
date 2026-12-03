@@ -5325,7 +5325,19 @@ document.getElementById('mkGo').addEventListener('click',function(){
                      "cheapest today and how much the rate moved.")
         home_canonical = f"{SITE_URL}/"
         home_url = f"{SITE_URL}/"
+        # WhatsApp share — today's cheapest 24K/22K baked into a wa.me link so
+        # the button needs no JS and refreshes with every daily build.
+        import urllib.parse as _urlp
+        _share_c24 = [b["rate"] for b in pulse_brands if b.get("rate")]
+        _sh24 = round(min(_share_c24)) if _share_c24 else round(med["24K"])
+        _sh22 = round(_sh24 * 22 / 24)
+        _wa_text = ("\U0001F4CA Gold rate today in India (" + display_date + ")\n"
+                    "24K: ₹" + inr(_sh24) + "/g  ·  22K: ₹" + inr(_sh22) + "/g\n"
+                    "(lowest across 14+ jewellers, pre-GST)\n\n"
+                    "Compare live & find the cheapest \U0001F449 " + SITE_URL)
+        _wa_href = "https://wa.me/?text=" + _urlp.quote(_wa_text)
         replacements = [
+            ("__WA_SHARE_HREF__", _wa_href),
             # canonical stays / - already there, no-op replacement is fine
             ('<link rel="canonical" href="https://mygoldrates.com/">',
              f'<link rel="canonical" href="{home_canonical}">'),
