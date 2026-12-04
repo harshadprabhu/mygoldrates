@@ -3,7 +3,7 @@
   "source_url": "https://mygoldrates.com",
   "description": "Daily gold rate today in India, compared across major jewellers. Per gram, Indian Rupees, pre-GST.",
   "date": "2026-12-04",
-  "last_updated": "2026-12-04T12:41:50.896931+05:30",
+  "last_updated": "2026-12-04T13:12:15.810081+05:30",
   "currency": "INR",
   "unit": "per gram",
   "gst": "excluded (pre-GST); add 3% for billed price",
@@ -13,8 +13,8 @@
     "18k": 9654.55
   },
   "lowest_24k": {
-    "jeweller": "ORRA",
-    "rate_per_gram_inr": 12788.76
+    "jeweller": "Senco Gold",
+    "rate_per_gram_inr": 12758.0
   },
   "ibja_reference_24k_999_per_gram_inr": 12524.0,
   "akgsma_south_india_22k_per_gram_inr": 11800.0,
