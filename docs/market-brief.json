@@ -1131,7 +1131,7 @@
   "2026-12-04": {
    "date": "2026-12-04",
    "paragraphs": [
-    "International gold is at $3,671 an ounce (-2.02% since 03 Dec), the rupee at ₹93.09 to the dollar (weaker by 0.01%), and the Indian jeweller board median at ₹12,873/g for 24K (-0.92%). In rupee terms the move came mostly from the world gold price (-2.02% gold, +0.01% USD/INR).",
+    "International gold is at $3,651 an ounce (-2.56% since 03 Dec), the rupee at ₹93.09 to the dollar (weaker by 0.01%), and the Indian jeweller board median at ₹12,873/g for 24K (-0.92%). In rupee terms the move came mostly from the world gold price (-2.56% gold, +0.01% USD/INR).",
     "What the world's gold news is about today: US interest rates (3 headlines), Records and profit-taking (3 headlines), Geopolitics and safe-haven buying (2 headlines), The US dollar (1 headline).",
     "<strong>US interest rates.</strong> Gold pays no interest, so expectations of lower US rates tend to support it and higher rates tend to weigh on it. In the news: <a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off</a> (Reuters); <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNLU91eXUwc2pQLXdfWU1XY0hxY2d0WWNsekNSMGstT2Y5SDBxaEgyWkFPS1JUSnRyd0NNQW1mbDZhZ0R2SkFDZVJXTDRCUTdoYS1RRk92WHhHMWNiTVRRVG5xU1k5OThhN29BRnVsSlRBM3MtSHA4ODE5Wk1GdHZPR2FvNWVfQnJIT1hScVM1ZW9tRFREOXhIYlVxVTdOUQ?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold prices surged 3% in a single day, breaking through the $3,760 mark! The convergence of the Federal Reserve&#x27;s blackout period and a retreat in the U.S. dollar has created a repair window for gold ahead of the non-farm payrolls report.</a> (Moomoo).",
     "<strong>Records and profit-taking.</strong> Big moves feed on themselves for a while, and sharp rallies attract profit-taking. In the news: <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHdVQ19PREV2WUUyNlR2TTBfM3hWbXhMTTNoSXRyMUJZNkJJMUdqd0Q5OHpiV1dGQ2xSWFVpVWpMaExpajFxZ3c3eGV4aHU4ZlBNYVdwMGJzNG1reE1oSnhoXy1OX0hvRmU2NTRCcTVxUW9pb3l3UDczeEZQUjhlVTY0dFhjUmZVVlVMVFVOVHBVLXg1ZW9pdWNCcXpfMHdxYkpnN3RKTmI2ZGRqRFNRbEtUSDcxN1BFVVdsS2FtUFpTWjQ?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">EXCLUSIVE: Indian lenders seek RBI relief as gold price slump strains borrowers, sources say</a> (Reuters); <a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQREkxTHFuNVRKTnlnSFpYZEhFelFJMlF3eF9lR19oLU9yQzV5X1V4NTJzMml2QmFWbFVzbVlWangtWExibkxubi1DVXRoWC1DRnV6M2xLdk5vc2tXeWdSTWZOTGk0WVZWSWlzcnN4N2VrM2gyUmZmdVBzbXVkT0dnV0hBQzkxd1lWRDhVbDlxaV9BM3lJYW5NZjdoSTQ5ZlhMck1vLVB4Mmd1czRpeU9IeVF4NlJhR09GSHNXa1RGaw?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold Price Forecast: Why I See the Latest Rally as a Selling Opportunity</a> (FXEmpire).",
@@ -1141,10 +1141,10 @@
    ],
    "snap": {
     "board24": 12872.73,
-    "gold_usd": 3671.439941,
+    "gold_usd": 3651.090088,
     "usdinr": 93.087307
    },
-   "summary": "gold -2.0%, news led by us interest rates",
+   "summary": "gold -2.6%, news led by us interest rates",
    "themes": {
     "central_banks": 1,
     "dollar": 1,
