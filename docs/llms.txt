@@ -12,7 +12,7 @@
 - Lowest 24K today: ₹12,715 per gram at Candere
 - IBJA 24K (999) reference: ₹12,524 per gram (pre-GST)
 - MCX gold futures (04DEC2026): ₹1,24,560 per 10g (995), -2.51%
-- Last updated: 2026-12-04T15:42:29.481417+05:30
+- Last updated: 2026-12-04T16:12:33.794268+05:30
 
 ## Key pages
 - Home: today's gold rate in India, live 24K/22K/18K per-gram rates from 35 jewellers lowest-first, with a GST toggle, MCX futures, the IBJA reference, spot gold and silver and this week's economic calendar: https://mygoldrates.com/
