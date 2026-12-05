@@ -1162,6 +1162,7 @@
    },
    "summary": "gold +1.1%, news led by us interest rates",
    "themes": {
+    "india_demand": 1,
     "inflation": 1,
     "investment": 2,
     "momentum": 1,
