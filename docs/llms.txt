@@ -12,7 +12,7 @@
 - Lowest 24K today: ₹13,200 per gram at Kalyan Jewellers
 - IBJA 24K (999) reference: ₹12,575 per gram (pre-GST)
 - MCX gold futures (05FEB2027): ₹1,30,159 per 10g (995), -0.06%
-- Last updated: 2026-12-06T16:14:41.914216+05:30
+- Last updated: 2026-12-06T16:43:21.845786+05:30
 
 ## Key pages
 - Home: today's gold rate in India, live 24K/22K/18K per-gram rates from 33 jewellers lowest-first, with a GST toggle, MCX futures, the IBJA reference, spot gold and silver and this week's economic calendar: https://mygoldrates.com/
