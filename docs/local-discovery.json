@@ -1,12 +1,13 @@
 {
- "generated_at": "2026-11-30T12:58:13.974980+00:00",
+ "generated_at": "2026-12-07T12:45:23.626561+00:00",
  "candidates": 66,
- "verified": 4,
- "promoted_inactive": 0,
+ "verified": 5,
+ "promoted_inactive": 1,
  "states_covered": [
   "Haryana",
   "Kerala",
   "Madhya Pradesh",
+  "Telangana",
   "West Bengal"
  ],
  "results": [
@@ -238,14 +239,14 @@
    "verdict": "dead",
    "note": "nothing resolved on any path",
    "tried": [
-    "/: ConnectionError",
-    "/in/pan-india/en/live-gold-rate.html: ConnectionError",
-    "/gold-rate-today/: ConnectionError",
-    "/gold-rate-today: ConnectionError",
+    "/: SSLError",
+    "/in/pan-india/en/live-gold-rate.html: SSLError",
+    "/gold-rate-today/: SSLError",
+    "/gold-rate-today: SSLError",
     "/gold-rate: SSLError",
-    "/goldrate: ConnectionError",
+    "/goldrate: SSLError",
     "/goldprice: SSLError",
-    "/gold-rate.html: ConnectionError"
+    "/gold-rate.html: SSLError"
    ],
    "may_work_with_render": false
   },
@@ -257,12 +258,12 @@
    "verdict": "dead",
    "note": "nothing resolved on any path",
    "tried": [
-    "/: ConnectionError",
+    "/: SSLError",
     "/in/pan-india/en/live-gold-rate.html: SSLError",
     "/gold-rate-today/: SSLError",
     "/gold-rate-today: SSLError",
     "/gold-rate: SSLError",
-    "/goldrate: ConnectionError",
+    "/goldrate: SSLError",
     "/goldprice: SSLError",
     "/gold-rate.html: SSLError"
    ],
@@ -468,7 +469,7 @@
    "purities": [
     "18K"
    ],
-   "canonical_24k": 22624.2,
+   "canonical_24k": 22976.8,
    "slug": "anjali-jewellers",
    "verdict": "verified",
    "note": "read 1 purity/purities via proximity"
@@ -503,7 +504,7 @@
     "18K",
     "22K"
    ],
-   "canonical_24k": 17176.36,
+   "canonical_24k": 17630.18,
    "slug": "shyam-sundar-co-jewellers",
    "verdict": "suspect",
    "note": "purity ratios inconsistent (22K/18K ratio off) - looks like retail or making-inclusive pricing, not a per-gram metal rate"
@@ -741,19 +742,15 @@
    "city": "Hyderabad",
    "name": "Mangatrai Pearls & Jewellers",
    "domain": "www.mangatrai.com",
-   "verdict": "no-rate",
-   "note": "responded but no purity-labelled rate found",
-   "tried": [
-    "/: no values",
-    "/in/pan-india/en/live-gold-rate.html: 404",
-    "/gold-rate-today/: 404",
-    "/gold-rate-today: 404",
-    "/gold-rate: 404",
-    "/goldrate: 404",
-    "/goldprice: 404",
-    "/gold-rate.html: 404"
+   "rate_url": "https://www.mangatrai.com",
+   "method": "proximity",
+   "purities": [
+    "18K"
    ],
-   "may_work_with_render": true
+   "canonical_24k": 11489.33,
+   "slug": "mangatrai-pearls-jewellers",
+   "verdict": "verified",
+   "note": "read 1 purity/purities via proximity"
   },
   {
    "state": "Telangana",
@@ -782,7 +779,7 @@
    "verdict": "dead",
    "note": "nothing resolved on any path",
    "tried": [
-    "/: ConnectionError",
+    "/: SSLError",
     "/in/pan-india/en/live-gold-rate.html: 404",
     "/gold-rate-today/: 404",
     "/gold-rate-today: 404",
@@ -859,11 +856,11 @@
    "note": "responded but no purity-labelled rate found",
    "tried": [
     "/: no values",
-    "/in/pan-india/en/live-gold-rate.html: SSLError",
+    "/in/pan-india/en/live-gold-rate.html: no values",
     "/gold-rate-today/: no values",
     "/gold-rate-today: no values",
-    "/gold-rate: soft-404",
-    "/goldrate: soft-404",
+    "/gold-rate: no values",
+    "/goldrate: no values",
     "/goldprice: no values",
     "/gold-rate.html: no values"
    ],
@@ -878,12 +875,12 @@
    "note": "nothing resolved on any path",
    "tried": [
     "/: SSLError",
-    "/in/pan-india/en/live-gold-rate.html: ConnectionError",
+    "/in/pan-india/en/live-gold-rate.html: SSLError",
     "/gold-rate-today/: SSLError",
-    "/gold-rate-today: ConnectionError",
+    "/gold-rate-today: SSLError",
     "/gold-rate: SSLError",
     "/goldrate: SSLError",
-    "/goldprice: ConnectionError",
+    "/goldprice: SSLError",
     "/gold-rate.html: SSLError"
    ],
    "may_work_with_render": false
@@ -1088,7 +1085,7 @@
    "purities": [
     "22K"
    ],
-   "canonical_24k": 13036.36,
+   "canonical_24k": 13440.0,
    "slug": "swarn-jewellers",
    "verdict": "verified",
    "note": "read 1 purity/purities via karatunit"
