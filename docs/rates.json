@@ -3,7 +3,7 @@
   "source_url": "https://mygoldrates.com",
   "description": "Daily gold rate today in India, compared across major jewellers. Per gram, Indian Rupees, pre-GST.",
   "date": "2026-12-08",
-  "last_updated": "2026-12-08T15:11:50.301557+05:30",
+  "last_updated": "2026-12-08T15:42:39.378506+05:30",
   "currency": "INR",
   "unit": "per gram",
   "gst": "excluded (pre-GST); add 3% for billed price",
@@ -22,13 +22,13 @@
     {
       "contract": "GOLD",
       "expiry": "05FEB2027",
-      "price_per_10g_inr": 129995.0,
-      "change_pct": 0.35
+      "price_per_10g_inr": 130029.0,
+      "change_pct": 0.38
     },
     {
       "contract": "GOLDM",
       "expiry": "05JAN2027",
-      "price_per_10g_inr": 128950.0,
+      "price_per_10g_inr": 128954.0,
       "change_pct": 0.36
     }
   ],
