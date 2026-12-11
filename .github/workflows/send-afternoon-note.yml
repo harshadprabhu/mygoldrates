@@ -1,0 +1,54 @@
+name: send-afternoon-note
+# One-off subscriber note (afternoon_note.py): today's rate + trend + outlook.
+# Run by hand only:
+#   mode=count -> how many subscribers would receive it (sends nothing)
+#   mode=test  -> one copy to the address in test_to (not recorded)
+#   mode=send  -> every mailable subscriber not yet sent this campaign; each
+#                 send is recorded, so a re-run never emails anyone twice.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "count, test or send"
+        required: true
+        default: count
+        type: choice
+        options: [count, test, send]
+      test_to:
+        description: "Address for a test copy (mode=test)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests supabase
+      - name: Send
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          ALERTS_FROM: ${{ secrets.ALERTS_FROM }}
+          MODE: ${{ inputs.mode }}
+        # Repo (and its run logs) are public: the test address is read from the
+        # event payload and masked, never placed in env where the log prints it.
+        run: |
+          if [ "$MODE" = "send" ]; then
+            python afternoon_note.py --send
+          elif [ "$MODE" = "test" ]; then
+            TEST_TO=$(jq -r '.inputs.test_to // ""' "$GITHUB_EVENT_PATH")
+            test -n "$TEST_TO" || { echo "test_to is empty"; exit 1; }
+            echo "::add-mask::$TEST_TO"
+            python afternoon_note.py --to "$TEST_TO"
+          else
+            python afternoon_note.py --count
+          fi
