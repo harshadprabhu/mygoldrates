@@ -1,19 +1,22 @@
 name: send-afternoon-note
 # One-off subscriber note (afternoon_note.py): today's rate + trend + outlook.
 # Run by hand only:
-#   mode=count -> how many subscribers would receive it (sends nothing)
-#   mode=test  -> one copy to the address in test_to (not recorded)
-#   mode=send  -> every mailable subscriber not yet sent this campaign; each
-#                 send is recorded, so a re-run never emails anyone twice.
+#   mode=count       -> how many subscribers would receive it (sends nothing)
+#   mode=breakdown   -> confirmed / unconfirmed / other counts (sends nothing)
+#   mode=test        -> one copy to the address in test_to (not recorded)
+#   mode=send        -> every mailable subscriber not yet sent this campaign; each
+#                       send is recorded, so a re-run never emails anyone twice.
+#   mode=unconfirmed -> the note PLUS the real confirm email to each unconfirmed
+#                       subscriber (recorded; a re-run never re-sends the note).
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "count, test or send"
+        description: "count, breakdown, test, send or unconfirmed"
         required: true
         default: count
         type: choice
-        options: [count, test, send]
+        options: [count, breakdown, test, send, unconfirmed]
       test_to:
         description: "Address for a test copy (mode=test)"
         required: false
@@ -44,6 +47,10 @@ jobs:
         run: |
           if [ "$MODE" = "send" ]; then
             python afternoon_note.py --send
+          elif [ "$MODE" = "unconfirmed" ]; then
+            python afternoon_note.py --unconfirmed
+          elif [ "$MODE" = "breakdown" ]; then
+            python afternoon_note.py --breakdown
           elif [ "$MODE" = "test" ]; then
             TEST_TO=$(jq -r '.inputs.test_to // ""' "$GITHUB_EVENT_PATH")
             test -n "$TEST_TO" || { echo "test_to is empty"; exit 1; }
