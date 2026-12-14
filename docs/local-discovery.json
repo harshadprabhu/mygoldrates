@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-07T12:45:23.626561+00:00",
+ "generated_at": "2026-12-14T18:43:13.678528+00:00",
  "candidates": 66,
  "verified": 5,
- "promoted_inactive": 1,
+ "promoted_inactive": 0,
  "states_covered": [
   "Haryana",
   "Kerala",
@@ -469,7 +469,7 @@
    "purities": [
     "18K"
    ],
-   "canonical_24k": 22976.8,
+   "canonical_24k": 22868.4,
    "slug": "anjali-jewellers",
    "verdict": "verified",
    "note": "read 1 purity/purities via proximity"
@@ -504,7 +504,7 @@
     "18K",
     "22K"
    ],
-   "canonical_24k": 17630.18,
+   "canonical_24k": 17302.91,
    "slug": "shyam-sundar-co-jewellers",
    "verdict": "suspect",
    "note": "purity ratios inconsistent (22K/18K ratio off) - looks like retail or making-inclusive pricing, not a per-gram metal rate"
@@ -514,19 +514,19 @@
    "city": "Mumbai",
    "name": "Popley",
    "domain": "www.popley.com",
-   "verdict": "no-rate",
-   "note": "responded but no purity-labelled rate found",
+   "verdict": "dead",
+   "note": "nothing resolved on any path",
    "tried": [
-    "/: no values",
-    "/in/pan-india/en/live-gold-rate.html: ConnectionError",
-    "/gold-rate-today/: ConnectionError",
-    "/gold-rate-today: ConnectionError",
-    "/gold-rate: ConnectionError",
-    "/goldrate: ConnectionError",
-    "/goldprice: ConnectionError",
-    "/gold-rate.html: ConnectionError"
+    "/: soft-404",
+    "/in/pan-india/en/live-gold-rate.html: soft-404",
+    "/gold-rate-today/: soft-404",
+    "/gold-rate-today: soft-404",
+    "/gold-rate: soft-404",
+    "/goldrate: soft-404",
+    "/goldprice: soft-404",
+    "/gold-rate.html: soft-404"
    ],
-   "may_work_with_render": true
+   "may_work_with_render": false
   },
   {
    "state": "Maharashtra",
@@ -909,10 +909,10 @@
    "city": "Kolkata",
    "name": "Sankar Jewellers",
    "domain": "www.sankarjewellers.com",
-   "verdict": "no-rate",
-   "note": "responded but no purity-labelled rate found",
+   "verdict": "dead",
+   "note": "nothing resolved on any path",
    "tried": [
-    "/: no values",
+    "/: 522",
     "/in/pan-india/en/live-gold-rate.html: soft-404",
     "/gold-rate-today/: soft-404",
     "/gold-rate-today: soft-404",
@@ -921,7 +921,7 @@
     "/goldprice: soft-404",
     "/gold-rate.html: soft-404"
    ],
-   "may_work_with_render": true
+   "may_work_with_render": false
   },
   {
    "state": "West Bengal",
@@ -1085,7 +1085,7 @@
    "purities": [
     "22K"
    ],
-   "canonical_24k": 13440.0,
+   "canonical_24k": 13167.27,
    "slug": "swarn-jewellers",
    "verdict": "verified",
    "note": "read 1 purity/purities via karatunit"
