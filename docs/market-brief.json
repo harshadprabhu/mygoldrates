@@ -1392,6 +1392,22 @@
     "momentum": 3,
     "rates": 7
    }
+  },
+  "2026-12-15": {
+   "date": "2026-12-15",
+   "paragraphs": [
+    "International gold is at $3,666 an ounce (-0.38% since 14 Dec), the rupee at ₹92.55 to the dollar, and the Indian jeweller board median at ₹12,845/g for 24K (+0.00%). In rupee terms the move came mostly from the world gold price (-0.38% gold, +0.00% USD/INR).",
+    "No clear theme in today's gold headlines.",
+    "High-impact US data due this week: Core PPI m/m, PPI m/m, Core Retail Sales m/m, Retail Sales m/m. Gold often moves sharply around these releases; which way is not knowable in advance.",
+    "For buyers: the gap between the cheapest and dearest jeweller on our board is ₹255/g today, and making charges usually differ by more than a day's price move. Compare the <a href=\"https://mygoldrates.com/\">live rates</a> and the <a href=\"https://mygoldrates.com/making-charges-comparison\">making charges</a> before you buy."
+   ],
+   "snap": {
+    "board24": 12845.45,
+    "gold_usd": 3666.030029,
+    "usdinr": 92.553405
+   },
+   "summary": "gold -0.4%",
+   "themes": {}
   }
  }
 }
