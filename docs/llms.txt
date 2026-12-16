@@ -12,7 +12,7 @@
 - Lowest 24K today: ₹12,752 per gram at ORRA
 - IBJA 24K (999) reference: ₹12,490 per gram (pre-GST)
 - MCX gold futures (05FEB2027): ₹1,24,390 per 10g (995), -0.01%
-- Last updated: 2026-12-17T01:34:22.167583+05:30
+- Last updated: 2026-12-17T03:01:38.031064+05:30
 
 ## Key pages
 - Home: today's gold rate in India, live 24K/22K/18K per-gram rates from 35 jewellers lowest-first, with a GST toggle, MCX futures, the IBJA reference, spot gold and silver and this week's economic calendar: https://mygoldrates.com/
