@@ -3,14 +3,14 @@
   "source_url": "https://mygoldrates.com",
   "description": "Daily gold rate today in India, compared across major jewellers. Per gram, Indian Rupees, pre-GST.",
   "date": "2026-12-18",
-  "last_updated": "2026-12-18T10:41:23.672459+05:30",
+  "last_updated": "2026-12-18T11:13:51.548347+05:30",
   "currency": "INR",
   "unit": "per gram",
   "gst": "excluded (pre-GST); add 3% for billed price",
   "median_rate_per_gram_inr": {
-    "24k": 12756.82,
-    "22k": 11693.75,
-    "18k": 9567.61
+    "24k": 12747.5,
+    "22k": 11685.21,
+    "18k": 9560.62
   },
   "lowest_24k": {
     "jeweller": "Candere",
@@ -22,14 +22,14 @@
     {
       "contract": "GOLD",
       "expiry": "05FEB2027",
-      "price_per_10g_inr": 125900.0,
-      "change_pct": -0.92
+      "price_per_10g_inr": 125883.0,
+      "change_pct": -0.94
     },
     {
       "contract": "GOLDM",
       "expiry": "05JAN2027",
-      "price_per_10g_inr": 125080.0,
-      "change_pct": -0.87
+      "price_per_10g_inr": 125032.0,
+      "change_pct": -0.91
     }
   ],
   "full_comparison": "https://mygoldrates.com/compare-jewellers-gold-rate",
