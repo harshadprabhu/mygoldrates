@@ -1472,7 +1472,7 @@
   "2026-12-18": {
    "date": "2026-12-18",
    "paragraphs": [
-    "International gold is at $3,668 an ounce (-1.24% since 17 Dec), the rupee at ₹92.39 to the dollar (weaker by 0.19%), and the Indian jeweller board median at ₹12,743/g for 24K (-0.18%). In rupee terms the move came mostly from the world gold price (-1.24% gold, +0.19% USD/INR).",
+    "International gold is at $3,655 an ounce (-1.58% since 17 Dec), the rupee at ₹92.39 to the dollar (weaker by 0.19%), and the Indian jeweller board median at ₹12,743/g for 24K (-0.18%). In rupee terms the move came mostly from the world gold price (-1.58% gold, +0.19% USD/INR).",
     "What the world's gold news is about today: US interest rates (6 headlines), The US dollar (6 headlines), Records and profit-taking (3 headlines), Geopolitics and safe-haven buying (1 headline).",
     "<strong>US interest rates.</strong> Gold pays no interest, so expectations of lower US rates tend to support it and higher rates tend to weigh on it. In the news: <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnVqU0l0ZWV5YzNhZ3FIQTVVT0ZnTk1EVW9mX1pGSTdMX0prMldqNXAyWGVhRjFEdWZjbGxhLXpaNU9DMUo5SFl6VXU1Wi1JMUVobEJkbFllblZIV3B4UUFmVEUwV2QyOGJhTzd6UndpZmYxOVU3WXpraEZ1VW5PVXVSMmxyZXQwTXJzUXdsNWw5NmduTVhHRXNxdUlWVkcwb2pj?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold price rises from two-week low as dollar eases, Fed outlook caps gains</a> (Mining.com); <a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPeWllNXBYcUZsbmJmMFJmaGFCd3hQaEVOY1ZlcF9pei1DTEprUjV1Z2Fld1J2bmhFVUxmMlU5U21Rb3R3ZTFyVjlsLTB6UUc3VkNqQU43QTEtMUZsQUNSZXJMbW1DRkVJb3hjYXJLXzFTN2huMzg2VnpIQU9IbHFTTkIwZFctQngtNTJwdXdrMlVBcFYzSF93eUlpYXBNLTlZLVlldUpQNzVOTFZnb2dndjViNmd6RXhESVZ1OWJqX0g2TUxvZkhUNXllMW9xakE?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold heads for second weekly loss as Fed rate hike bets weigh on bullion</a> (Investing.com).",
     "<strong>The US dollar.</strong> Gold is priced in dollars: a stronger dollar usually pushes it down, a weaker one lifts it. In the news: <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnVqU0l0ZWV5YzNhZ3FIQTVVT0ZnTk1EVW9mX1pGSTdMX0prMldqNXAyWGVhRjFEdWZjbGxhLXpaNU9DMUo5SFl6VXU1Wi1JMUVobEJkbFllblZIV3B4UUFmVEUwV2QyOGJhTzd6UndpZmYxOVU3WXpraEZ1VW5PVXVSMmxyZXQwTXJzUXdsNWw5NmduTVhHRXNxdUlWVkcwb2pj?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold price rises from two-week low as dollar eases, Fed outlook caps gains</a> (Mining.com); <a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxPV0djdFc2YVJZNWVzdUhNSDJlNm5TMWh1QW5Xb1ZQdTZmZW9QNy1nWWp0U3JGdVVKYmstWUZWOGFMRHhES3QwS3Nqal8tWEtkc0ZERjVuZ2xsak5uaWFrLVVoQ0JMa2F3bVNYYy1vYVUwTTR3SzBJcnBlRWNjeU5kZFgwX2s4X29yRlZLMjJfbmZDbG9aRUNDamxqb1c0UTJ0Y2o2WG9FQnhxODZzZ1hVbEc1cmFrM1l1YkhUUFVhUXN3RjNMWndpSEhsMGJxT3JQVVRoNDU1aGxkQ2VUam0yVEpTbm9MRU1kM3Zfa2xpWGxjQzNxbTRMUVZBQ2JTaW9mU0I4NzE2Sm1lcm82ME1OeTh3?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Dollar Rally Stalls! Silver Prices Surge, Can Gold Prices Top $3,700? | Metals Minute Phil Streible</a> (The Globe and Mail).",
@@ -1482,10 +1482,10 @@
    ],
    "snap": {
     "board24": 12743.18,
-    "gold_usd": 3667.909912,
+    "gold_usd": 3655.26001,
     "usdinr": 92.390491
    },
-   "summary": "gold -1.2%, news led by us interest rates",
+   "summary": "gold -1.6%, news led by us interest rates",
    "themes": {
     "dollar": 6,
     "momentum": 3,
