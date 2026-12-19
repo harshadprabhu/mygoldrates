@@ -3,21 +3,21 @@
   "source_url": "https://mygoldrates.com",
   "description": "Daily gold rate today in India, compared across major jewellers. Per gram, Indian Rupees, pre-GST.",
   "date": "2026-12-19",
-  "last_updated": "2026-12-19T09:12:28.907503+05:30",
+  "last_updated": "2026-12-19T09:43:23.177375+05:30",
   "currency": "INR",
   "unit": "per gram",
   "gst": "excluded (pre-GST); add 3% for billed price",
   "median_rate_per_gram_inr": {
-    "24k": 12743.18,
-    "22k": 11681.25,
-    "18k": 9557.39
+    "24k": 12748.64,
+    "22k": 11686.25,
+    "18k": 9561.48
   },
   "lowest_24k": {
     "jeweller": "Reliance Jewels",
     "rate_per_gram_inr": 12719.0
   },
   "ibja_reference_24k_999_per_gram_inr": 12497.0,
-  "akgsma_south_india_22k_per_gram_inr": 11675.0,
+  "akgsma_south_india_22k_per_gram_inr": null,
   "mcx_gold_futures": [
     {
       "contract": "GOLD",
@@ -33,7 +33,7 @@
     }
   ],
   "full_comparison": "https://mygoldrates.com/compare-jewellers-gold-rate",
-  "jeweller_count": 34,
+  "jeweller_count": 35,
   "city_pages": [
     "https://mygoldrates.com/gold-rate-today-in-mumbai",
     "https://mygoldrates.com/gold-rate-today-in-delhi",
