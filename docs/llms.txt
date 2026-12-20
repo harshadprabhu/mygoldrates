@@ -12,7 +12,7 @@
 - Lowest 24K today: ₹12,731 per gram at Reliance Jewels
 - IBJA 24K (999) reference: ₹12,497 per gram (pre-GST)
 - MCX gold futures (05FEB2027): ₹1,25,800 per 10g (995), +0.06%
-- Last updated: 2026-12-20T12:11:19.997708+05:30
+- Last updated: 2026-12-20T12:47:13.798590+05:30
 
 ## Key pages
 - Home: today's gold rate in India, live 24K/22K/18K per-gram rates from 34 jewellers lowest-first, with a GST toggle, MCX futures, the IBJA reference, spot gold and silver and this week's economic calendar: https://mygoldrates.com/
@@ -98,7 +98,6 @@
 - Bhima Jewels: https://mygoldrates.com/bhima-jewels-gold-rate-today
 - BlueStone: https://mygoldrates.com/bluestone-gold-rate-today
 - C Krishniah Chetty: https://mygoldrates.com/c-krishniah-chetty-gold-rate-today
-- Candere: https://mygoldrates.com/candere-gold-rate-today
 - D.P. Jewellers: https://mygoldrates.com/dp-jewellers-gold-rate-today
 - GRT Jewellers: https://mygoldrates.com/grt-jewellers-gold-rate-today
 - Indriya: https://mygoldrates.com/indriya-gold-rate-today
@@ -126,6 +125,7 @@
 - Tanishq: https://mygoldrates.com/tanishq-gold-rate-today
 - Thangamayil Jewellery: https://mygoldrates.com/thangamayil-jewellery-gold-rate-today
 - Vaibhav Jewellers: https://mygoldrates.com/vaibhav-jewellers-gold-rate-today
+- Vummidi Bangaru: https://mygoldrates.com/vummidi-bangaru-gold-rate-today
 - Waman Hari Pethe: https://mygoldrates.com/waman-hari-pethe-gold-rate-today
 
 ## Only on the site
