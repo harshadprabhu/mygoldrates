@@ -9,10 +9,10 @@
 - 24K (999) median: ₹12,715 per gram (pre-GST)
 - 22K (916) median: ₹11,655 per gram (pre-GST)
 - 18K (750) median: ₹9,536 per gram (pre-GST)
-- Lowest 24K today: ₹12,687 per gram at Reliance Jewels
+- Lowest 24K today: ₹12,589 per gram at Candere
 - IBJA 24K (999) reference: ₹12,489 per gram (pre-GST)
-- MCX gold futures (05FEB2027): ₹1,23,980 per 10g (995), -0.49%
-- Last updated: 2026-12-22T09:44:25.432835+05:30
+- MCX gold futures (05FEB2027): ₹1,23,758 per 10g (995), -0.67%
+- Last updated: 2026-12-22T10:13:34.681679+05:30
 
 ## Key pages
 - Home: today's gold rate in India, live 24K/22K/18K per-gram rates from 33 jewellers lowest-first, with a GST toggle, MCX futures, the IBJA reference, spot gold and silver and this week's economic calendar: https://mygoldrates.com/
