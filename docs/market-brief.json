@@ -1623,7 +1623,7 @@
   "2026-12-24": {
    "date": "2026-12-24",
    "paragraphs": [
-    "International gold is at $3,657 an ounce (+1.61% since 23 Dec), the rupee at ₹92.91 to the dollar (weaker by 0.10%), and the Indian jeweller board median at ₹12,698/g for 24K (+0.69%). In rupee terms the move came mostly from the world gold price (+1.61% gold, +0.10% USD/INR).",
+    "International gold is at $3,652 an ounce (+1.46% since 23 Dec), the rupee at ₹92.91 to the dollar (weaker by 0.10%), and the Indian jeweller board median at ₹12,698/g for 24K (+0.69%). In rupee terms the move came mostly from the world gold price (+1.46% gold, +0.10% USD/INR).",
     "What the world's gold news is about today: US interest rates (4 headlines), Inflation (2 headlines), Indian demand (2 headlines), The US dollar (1 headline).",
     "<strong>US interest rates.</strong> Gold pays no interest, so expectations of lower US rates tend to support it and higher rates tend to weigh on it. In the news: <a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWXB1OW03OGRaQ3J6TkVWcl9HaS1kLXc?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious By Investing.com</a> (Investing.com); <a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBvSzZKSklkY1lfUjZXQ3ZMazNtWWl4WC1weEtRMWJETDhuLW5PVUY2VTU0b0I0MGpGMjluRWN6WUZHTUd1cWstMmVRaTZBZjR4c1RhXzZXNm9PRFY4MjYxZ19xclBTeEw5MXVrQkdWTVFGUmM?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold holds near $3,620 as traders raise bets on January Fed hike</a> (PRESS Insider).",
     "<strong>Inflation.</strong> Gold is held as an inflation hedge, though hot inflation can also mean higher rates, which cuts the other way. In the news: <a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold price falls as US rate-hike bets persist despite soft inflation data</a> (Mining.com); <a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold near one-month low as US rate-hike bets persist despite soft inflation data</a> (Reuters).",
@@ -1633,10 +1633,10 @@
    ],
    "snap": {
     "board24": 12698.18,
-    "gold_usd": 3657.25,
+    "gold_usd": 3652.120117,
     "usdinr": 92.913407
    },
-   "summary": "gold +1.6%, news led by us interest rates",
+   "summary": "gold +1.5%, news led by us interest rates",
    "themes": {
     "central_banks": 1,
     "dollar": 1,
