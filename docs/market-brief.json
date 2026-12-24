@@ -1623,7 +1623,7 @@
   "2026-12-24": {
    "date": "2026-12-24",
    "paragraphs": [
-    "International gold is at $3,639 an ounce (+1.11% since 23 Dec), the rupee at ₹92.91 to the dollar (weaker by 0.10%), and the Indian jeweller board median at ₹12,698/g for 24K (+0.69%). In rupee terms the move came mostly from the world gold price (+1.11% gold, +0.10% USD/INR).",
+    "International gold is at $3,637 an ounce (+1.06% since 23 Dec), the rupee at ₹92.91 to the dollar (weaker by 0.10%), and the Indian jeweller board median at ₹12,698/g for 24K (+0.69%). In rupee terms the move came mostly from the world gold price (+1.06% gold, +0.10% USD/INR).",
     "What the world's gold news is about today: US interest rates (5 headlines), Inflation (5 headlines), The US dollar (1 headline), Indian demand (1 headline).",
     "<strong>US interest rates.</strong> Gold pays no interest, so expectations of lower US rates tend to support it and higher rates tend to weigh on it. In the news: <a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold lackluster as sticky inflation reinforces Fed rate-hike bets</a> (CNBC); <a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQM2JFLWFDMVdtWjlTQjVNQm1iM09XRHFVVEo3cTZHcDlEV1pqQUhja1I3a0lMZ2x5bDllV0hNVFRxXzVJdGFUdkNESm1NOFZYc29heERsRF9KRjBtcEp1TkxkQnRJa1kxYjJrZ3I1dUdnMGY3Y2NiVEJrdUQ1eXNUYkh6Tk9lMHM5d2ZMZkN2RmdJZFVGMlg1MGJCSFZTaERkcHkxcWJVTjEzd3p0UXZyQUVXRGNvWkZVZC02djh4ZkZ1S1Zhd1hYdUxJU2pxZw?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold prices mixed as U.S. spending data, Fed rate outlook keep investors cautious By Investing.com</a> (Investing.com South Africa).",
     "<strong>Inflation.</strong> Gold is held as an inflation hedge, though hot inflation can also mean higher rates, which cuts the other way. In the news: <a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWXB1OW03OGRaQ3J6TkVWcl9HaS1kLXc?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold prices rise as dollar retreats, investors assess U.S. inflation outlook By Investing.com</a> (Investing.com); <a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBJQWdLS2xJanNyS0lCYmZBZUp0LXF4NXVabTd4ejVoc0l4WllpUEM4N2tmbFcyamczc0dmR2xLOUdhLXNpTHZLRG4xbUFQSERaaTF0Um9SaVZNNV9qSVdSS2ZpVnBOWkRfZ2lmTXdxX0YwNG1HZWxhb213?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold Price Today: Back Near $3,650 on Christmas Eve After Core PCE Hits 3.4%</a> (FinanceFeeds).",
@@ -1633,7 +1633,7 @@
    ],
    "snap": {
     "board24": 12698.18,
-    "gold_usd": 3639.379883,
+    "gold_usd": 3637.47998,
     "usdinr": 92.913407
    },
    "summary": "gold +1.1%, news led by us interest rates",
@@ -1641,6 +1641,7 @@
     "dollar": 1,
     "india_demand": 1,
     "inflation": 5,
+    "momentum": 1,
     "rates": 5
    }
   }
