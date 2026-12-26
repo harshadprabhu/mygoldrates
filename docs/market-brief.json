@@ -1673,10 +1673,10 @@
    "date": "2026-12-26",
    "paragraphs": [
     "International gold is at $3,637 an ounce (+0.00% since 25 Dec), the rupee at ₹92.95 to the dollar (stronger by 0.01%), and the Indian jeweller board median at ₹12,725/g for 24K (+0.00%).",
-    "What the world's gold news is about today: US interest rates (1 headline), The US dollar (1 headline), Central bank buying (1 headline), Records and profit-taking (1 headline).",
+    "What the world's gold news is about today: US interest rates (1 headline), The US dollar (1 headline), Geopolitics and safe-haven buying (1 headline), Central bank buying (1 headline).",
     "<strong>US interest rates.</strong> Gold pays no interest, so expectations of lower US rates tend to support it and higher rates tend to weigh on it. In the news: <a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzhFRkdFemNpazJTWmdpYWJiNHJQRzhCY083MVVQMXdMeC05cktXWXlXeGxMYnpBUGoyS1VhU3ZSYnYwU2RlN3NSdFB3OUpoaGlELXB1UWNoVzVESmNPSjFWRXl2MF9hOXNlTm1PbHNiVG1fNTZiY3NiMFlScWNjUGhWLXM2RGk2SlpDdENNOGFlRTJaX3JIVU91MF9QU2tIbWVPaGlPZGNucERFMmFld3h3?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">World gold prices recover unexpectedly, interest rate expectations reverse</a> (Laodong.vn).",
     "<strong>The US dollar.</strong> Gold is priced in dollars: a stronger dollar usually pushes it down, a weaker one lifts it. In the news: <a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYUlwOXVjTU0xQmpYZmFwamFCZ0VVVENzeVBXZmZNM3JzTXhRVjh6SGw1TVVXcHRzT05obkx0UHROQ2k4SEdPa0NFYWlMWWk4bDlMOXRYOE5MX296Y21ra0NiSFRmcDlVWGIyUjZuaWg5emNJNWtranBGMUJ6cGNKZEZRT01GZ1pRcmpaTmZjeG5uQUl0eG13dHZrRm9uY3diMTdfRTJmOHF6ampLay1kNkZLVGV5MFlaZlNFcHk5aVphcFg0RXJEUg?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold prices today, December 26th, are temporarily dormant, while the US dollar has surged to its strongest level in 4 years. Will there be any volatility ahead?</a> (Vietnam.vn).",
-    "<strong>Central bank buying.</strong> Central banks have been steady buyers of gold, a large and patient source of demand. In the news: <a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPM1VCUVZ0UFp4UzNMc29mckRzbDlwQ1FuZ184OGkzcHBTUEhxb0NRM0tjSFFfUl82NkVyRG1LcktHMVZJY2NtczFCYUNyRm12VHpPWUUwMG52bExDQ2NTdFVLck5uMVk5TTZhXzFmS0ZJQndJajZ2S2ZaNXNCY21YbWJwMlV3bjlHZ3J2dEk5ZjlJLTJPYkhvMi12RnJlWlY4QVhYbV9iaDl1RHlNXzFDWXBYNHZoRm1pMzZvYk93bFFrLXNtakN4S3lR0gHPAUFVX3lxTE5fNXAwaE9wdzlMd0FwSDhqOHVxMnJJdzkxSzBXN2Q3NmhHU0tjZGY5QmJ5Q19haUlzNG5IeHFQTkxpZ0ZNcnJlYVRrREExTTRpbDNOdWpTYWhLS0w4SVBZQnNLYTFEQ1cwVERXRlFVcDVvVl9rYmdLcVVGOWV4RktHRlBPN3d4ZjhGWmpaOGJXRzBweTV4MVRrU2NHeUVkRnM2V3hzcmVXcnpucmlXb21NdzRCU2haSEI0bG92Z1J6SzNnbVpYOHE0ZmNHY091SQ?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Fx reserves dip $1.2bn due to gold price fall</a> (The Times of India).",
+    "<strong>Geopolitics and safe-haven buying.</strong> Uncertainty sends investors to gold as a store of value. In the news: <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPNXZEQU9Ma29KSkkycjY4d2FyZmJBQ2JwLXpIYTVJd0p5WFVfVklCaEtYU0I5T2p0ajRCdnVGdThiLVlvcHF6VkFFTVhlSXMyY19ZY0JWX2tzaFdTN0hTZmtjckx6QXByS2J2aFRCcVRDcldIeE1SdW1wcWxpalV3MzVKdXNtekNsbEttWEdLZ2NvUEFKMG9VR2FiSTNjY1dI?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold Prices Could Average $4,500 in 2027 as Investors Seek Safe-Haven Assets</a> (Tekedia).",
     "High-impact US data due this week: Core PCE Price Index m/m, Final GDP q/q. Gold often moves sharply around these releases; which way is not knowable in advance.",
     "For buyers: the gap between the cheapest and dearest jeweller on our board is ₹605/g today, and making charges usually differ by more than a day's price move. Compare the <a href=\"https://mygoldrates.com/\">live rates</a> and the <a href=\"https://mygoldrates.com/making-charges-comparison\">making charges</a> before you buy."
    ],
@@ -1690,7 +1690,8 @@
     "central_banks": 1,
     "dollar": 1,
     "momentum": 1,
-    "rates": 1
+    "rates": 1,
+    "safe_haven": 1
    }
   }
  }
