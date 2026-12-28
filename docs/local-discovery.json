@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:43:13.678528+00:00",
+ "generated_at": "2026-12-28T11:03:22.559751+00:00",
  "candidates": 66,
  "verified": 5,
  "promoted_inactive": 0,
@@ -239,11 +239,11 @@
    "verdict": "dead",
    "note": "nothing resolved on any path",
    "tried": [
-    "/: SSLError",
-    "/in/pan-india/en/live-gold-rate.html: SSLError",
-    "/gold-rate-today/: SSLError",
-    "/gold-rate-today: SSLError",
-    "/gold-rate: SSLError",
+    "/: ConnectionError",
+    "/in/pan-india/en/live-gold-rate.html: ConnectionError",
+    "/gold-rate-today/: ConnectionError",
+    "/gold-rate-today: ConnectionError",
+    "/gold-rate: ConnectionError",
     "/goldrate: SSLError",
     "/goldprice: SSLError",
     "/gold-rate.html: SSLError"
@@ -259,13 +259,13 @@
    "note": "nothing resolved on any path",
    "tried": [
     "/: SSLError",
-    "/in/pan-india/en/live-gold-rate.html: SSLError",
+    "/in/pan-india/en/live-gold-rate.html: ConnectionError",
     "/gold-rate-today/: SSLError",
     "/gold-rate-today: SSLError",
     "/gold-rate: SSLError",
-    "/goldrate: SSLError",
-    "/goldprice: SSLError",
-    "/gold-rate.html: SSLError"
+    "/goldrate: ConnectionError",
+    "/goldprice: ConnectionError",
+    "/gold-rate.html: ConnectionError"
    ],
    "may_work_with_render": false
   },
@@ -296,14 +296,14 @@
    "verdict": "dead",
    "note": "nothing resolved on any path",
    "tried": [
-    "/: soft-404",
-    "/in/pan-india/en/live-gold-rate.html: soft-404",
-    "/gold-rate-today/: soft-404",
-    "/gold-rate-today: soft-404",
-    "/gold-rate: soft-404",
-    "/goldrate: soft-404",
-    "/goldprice: soft-404",
-    "/gold-rate.html: soft-404"
+    "/: ConnectionError",
+    "/in/pan-india/en/live-gold-rate.html: ConnectionError",
+    "/gold-rate-today/: ConnectionError",
+    "/gold-rate-today: ConnectionError",
+    "/gold-rate: ConnectionError",
+    "/goldrate: ConnectionError",
+    "/goldprice: ConnectionError",
+    "/gold-rate.html: ConnectionError"
    ],
    "may_work_with_render": false
   },
@@ -331,17 +331,17 @@
    "city": "Thrissur",
    "name": "Manappuram Jewellers",
    "domain": "www.manappuramjewellers.com",
-   "verdict": "no-rate",
-   "note": "responded but no purity-labelled rate found",
+   "verdict": "blocked",
+   "note": "bot-walled on every path tried",
    "tried": [
-    "/: no values",
-    "/in/pan-india/en/live-gold-rate.html: 404",
-    "/gold-rate-today/: 404",
-    "/gold-rate-today: 404",
-    "/gold-rate: 404",
-    "/goldrate: 404",
-    "/goldprice: 404",
-    "/gold-rate.html: 404"
+    "/: blocked 403",
+    "/in/pan-india/en/live-gold-rate.html: blocked 403",
+    "/gold-rate-today/: blocked 403",
+    "/gold-rate-today: blocked 403",
+    "/gold-rate: blocked 403",
+    "/goldrate: blocked 403",
+    "/goldprice: blocked 403",
+    "/gold-rate.html: blocked 403"
    ],
    "may_work_with_render": true
   },
@@ -469,7 +469,7 @@
    "purities": [
     "18K"
    ],
-   "canonical_24k": 22868.4,
+   "canonical_24k": 22636.07,
    "slug": "anjali-jewellers",
    "verdict": "verified",
    "note": "read 1 purity/purities via proximity"
@@ -504,7 +504,7 @@
     "18K",
     "22K"
    ],
-   "canonical_24k": 17302.91,
+   "canonical_24k": 17531.13,
    "slug": "shyam-sundar-co-jewellers",
    "verdict": "suspect",
    "note": "purity ratios inconsistent (22K/18K ratio off) - looks like retail or making-inclusive pricing, not a per-gram metal rate"
@@ -628,17 +628,17 @@
    "city": "Lucknow",
    "name": "Lala Jugal Kishore Jewellers",
    "domain": "www.lalajugalkishore.com",
-   "verdict": "no-rate",
-   "note": "responded but no purity-labelled rate found",
+   "verdict": "blocked",
+   "note": "bot-walled on every path tried",
    "tried": [
-    "/: no values",
-    "/in/pan-india/en/live-gold-rate.html: 404",
-    "/gold-rate-today/: 404",
-    "/gold-rate-today: 404",
-    "/gold-rate: 404",
-    "/goldrate: 404",
-    "/goldprice: 404",
-    "/gold-rate.html: 404"
+    "/: blocked 403",
+    "/in/pan-india/en/live-gold-rate.html: blocked 403",
+    "/gold-rate-today/: blocked 403",
+    "/gold-rate-today: blocked 403",
+    "/gold-rate: blocked 403",
+    "/goldrate: blocked 403",
+    "/goldprice: blocked 403",
+    "/gold-rate.html: blocked 403"
    ],
    "may_work_with_render": true
   },
@@ -742,15 +742,15 @@
    "city": "Hyderabad",
    "name": "Mangatrai Pearls & Jewellers",
    "domain": "www.mangatrai.com",
-   "rate_url": "https://www.mangatrai.com",
-   "method": "proximity",
+   "rate_url": "https://www.mangatrai.com/",
+   "method": "rendered/proximity",
    "purities": [
     "18K"
    ],
-   "canonical_24k": 11489.33,
+   "canonical_24k": 10884.0,
    "slug": "mangatrai-pearls-jewellers",
    "verdict": "verified",
-   "note": "read 1 purity/purities via proximity"
+   "note": "read 1 purity/purities after render"
   },
   {
    "state": "Telangana",
@@ -875,13 +875,13 @@
    "note": "nothing resolved on any path",
    "tried": [
     "/: SSLError",
-    "/in/pan-india/en/live-gold-rate.html: SSLError",
-    "/gold-rate-today/: SSLError",
+    "/in/pan-india/en/live-gold-rate.html: ConnectionError",
+    "/gold-rate-today/: ConnectionError",
     "/gold-rate-today: SSLError",
     "/gold-rate: SSLError",
-    "/goldrate: SSLError",
+    "/goldrate: ConnectionError",
     "/goldprice: SSLError",
-    "/gold-rate.html: SSLError"
+    "/gold-rate.html: ConnectionError"
    ],
    "may_work_with_render": false
   },
@@ -909,10 +909,10 @@
    "city": "Kolkata",
    "name": "Sankar Jewellers",
    "domain": "www.sankarjewellers.com",
-   "verdict": "dead",
-   "note": "nothing resolved on any path",
+   "verdict": "no-rate",
+   "note": "responded but no purity-labelled rate found",
    "tried": [
-    "/: 522",
+    "/: no values",
     "/in/pan-india/en/live-gold-rate.html: soft-404",
     "/gold-rate-today/: soft-404",
     "/gold-rate-today: soft-404",
@@ -921,7 +921,7 @@
     "/goldprice: soft-404",
     "/gold-rate.html: soft-404"
    ],
-   "may_work_with_render": false
+   "may_work_with_render": true
   },
   {
    "state": "West Bengal",
@@ -1080,15 +1080,15 @@
    "city": "Panchkula",
    "name": "Swarn Jewellers",
    "domain": "www.swarnjewellers.com",
-   "rate_url": "https://www.swarnjewellers.com",
-   "method": "karatunit",
+   "rate_url": "https://www.swarnjewellers.com/",
+   "method": "rendered/karatunit",
    "purities": [
     "22K"
    ],
-   "canonical_24k": 13167.27,
+   "canonical_24k": 12960.0,
    "slug": "swarn-jewellers",
    "verdict": "verified",
-   "note": "read 1 purity/purities via karatunit"
+   "note": "read 1 purity/purities after render"
   },
   {
    "state": "Assam",
@@ -1156,13 +1156,13 @@
    "note": "responded but no purity-labelled rate found",
    "tried": [
     "/: no values",
-    "/in/pan-india/en/live-gold-rate.html: 404",
-    "/gold-rate-today/: 404",
-    "/gold-rate-today: 404",
-    "/gold-rate: 404",
-    "/goldrate: 404",
-    "/goldprice: 404",
-    "/gold-rate.html: 404"
+    "/in/pan-india/en/live-gold-rate.html: no values",
+    "/gold-rate-today/: no values",
+    "/gold-rate-today: no values",
+    "/gold-rate: no values",
+    "/goldrate: no values",
+    "/goldprice: no values",
+    "/gold-rate.html: no values"
    ],
    "may_work_with_render": true
   },
