@@ -1,7 +1,7 @@
 # MyGoldRates.com
 
 > India's daily gold rate comparison platform. We publish today's 24K, 22K
-> and 18K gold rates compared across 23 of India's leading
+> and 18K gold rates compared across 26 of India's leading
 > jewellers, with the IBJA bullion reference and MCX gold futures, updated
 > every day. All rates are per gram in Indian Rupees (INR), pre-GST.
 
@@ -11,11 +11,11 @@
 - 18K (750) median: ₹9,446 per gram (pre-GST)
 - Lowest 24K today: ₹12,578 per gram at Reliance Jewels
 - IBJA 24K (999) reference: ₹12,473 per gram (pre-GST)
-- MCX gold futures (05FEB2027): ₹1,25,019 per 10g (995), -0.26%
-- Last updated: 2026-12-28T12:11:40.412270+05:30
+- MCX gold futures (05FEB2027): ₹1,24,786 per 10g (995), -0.45%
+- Last updated: 2026-12-28T12:42:25.499069+05:30
 
 ## Key pages
-- Home: today's gold rate in India, live 24K/22K/18K per-gram rates from 23 jewellers lowest-first, with a GST toggle, MCX futures, the IBJA reference, spot gold and silver and this week's economic calendar: https://mygoldrates.com/
+- Home: today's gold rate in India, live 24K/22K/18K per-gram rates from 26 jewellers lowest-first, with a GST toggle, MCX futures, the IBJA reference, spot gold and silver and this week's economic calendar: https://mygoldrates.com/
 - Gold market today (daily analysis of what moved gold and why, from the day's prices and world gold news): https://mygoldrates.com/gold-market-today
 - Gold rate history, day by day for every month: https://mygoldrates.com/gold-rate-history
 - Gold rate near me (finds the nearest city we cover, on the device): https://mygoldrates.com/gold-rate-near-me
@@ -107,12 +107,15 @@
 - Khazana Jewellery: https://mygoldrates.com/khazana-jewellery-gold-rate-today
 - Khimji Jewellers: https://mygoldrates.com/khimji-jewellers-gold-rate-today
 - Malabar Gold: https://mygoldrates.com/malabar-gold-rate-today
+- Manubhai Jewellers: https://mygoldrates.com/manubhai-jewellers-gold-rate-today
 - NAC Jewellers: https://mygoldrates.com/nac-jewellers-gold-rate-today
+- ORRA: https://mygoldrates.com/orra-gold-rate-today
 - PN Gadgil: https://mygoldrates.com/pn-gadgil-gold-rate-today
 - PN Gadgil & Sons: https://mygoldrates.com/pn-gadgil-sons-gold-rate-today
 - Prince Jewellery: https://mygoldrates.com/prince-jewellery-gold-rate-today
 - Reliance Jewels: https://mygoldrates.com/reliance-jewels-gold-rate-today
 - Rushabh Jewels: https://mygoldrates.com/rushabh-jewels-gold-rate-today
+- Senco Gold: https://mygoldrates.com/senco-gold-rate-today
 - Tanishq: https://mygoldrates.com/tanishq-gold-rate-today
 - Vaibhav Jewellers: https://mygoldrates.com/vaibhav-jewellers-gold-rate-today
 - Vummidi Bangaru: https://mygoldrates.com/vummidi-bangaru-gold-rate-today
@@ -127,7 +130,7 @@ These are not in this file or any feed - send readers to the site for them:
 - Jewellers Digest, the daily market outlook: https://mygoldrates.com/jewellers-digest
 
 ## About the data
-- Coverage: 23 major Indian jewellers plus the IBJA bullion benchmark and MCX gold futures.
+- Coverage: 26 major Indian jewellers plus the IBJA bullion benchmark and MCX gold futures.
 - Purities: 24K (99.9% / 999), 22K (91.6% / 916), 18K (75.0% / 750).
 - Unit & currency: per gram, Indian Rupees (INR).
 - GST: rates shown are pre-GST; add 3% GST for the billed price. Making charges are extra and vary by design.
