@@ -11,8 +11,8 @@
 - 18K (750) median: ₹9,450 per gram (pre-GST)
 - Lowest 24K today: ₹12,540 per gram at Senco Gold
 - IBJA 24K (999) reference: ₹12,327 per gram (pre-GST)
-- MCX gold futures (05FEB2027): ₹1,24,440 per 10g (995), +0.18%
-- Last updated: 2027-01-01T01:51:37.180198+05:30
+- MCX gold futures (05FEB2027): ₹1,24,289 per 10g (995), +0.05%
+- Last updated: 2027-01-01T09:14:53.469656+05:30
 
 ## Key pages
 - Home: today's gold rate in India, live 24K/22K/18K per-gram rates from 35 jewellers lowest-first, with a GST toggle, MCX futures, the IBJA reference, spot gold and silver and this week's economic calendar: https://mygoldrates.com/
@@ -115,6 +115,7 @@
 - Mehta Jewellers: https://mygoldrates.com/mehta-jewellers-gold-rate-today
 - NAC Jewellers: https://mygoldrates.com/nac-jewellers-gold-rate-today
 - ORRA: https://mygoldrates.com/orra-gold-rate-today
+- P.C. Chandra Jewellers: https://mygoldrates.com/pc-chandra-jewellers-gold-rate-today
 - PN Gadgil: https://mygoldrates.com/pn-gadgil-gold-rate-today
 - PN Gadgil & Sons: https://mygoldrates.com/pn-gadgil-sons-gold-rate-today
 - Prince Jewellery: https://mygoldrates.com/prince-jewellery-gold-rate-today
@@ -126,7 +127,6 @@
 - Tanishq: https://mygoldrates.com/tanishq-gold-rate-today
 - Thangamayil Jewellery: https://mygoldrates.com/thangamayil-jewellery-gold-rate-today
 - Vaibhav Jewellers: https://mygoldrates.com/vaibhav-jewellers-gold-rate-today
-- Vummidi Bangaru: https://mygoldrates.com/vummidi-bangaru-gold-rate-today
 - Waman Hari Pethe: https://mygoldrates.com/waman-hari-pethe-gold-rate-today
 
 ## Only on the site
