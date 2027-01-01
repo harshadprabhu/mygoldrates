@@ -1831,6 +1831,7 @@
    "summary": "gold +0.1%, news led by us interest rates",
    "themes": {
     "central_banks": 2,
+    "dollar": 1,
     "inflation": 1,
     "momentum": 4,
     "rates": 4,
