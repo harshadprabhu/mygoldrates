@@ -1837,6 +1837,32 @@
     "rupee": 1,
     "safe_haven": 1
    }
+  },
+  "2027-01-02": {
+   "date": "2027-01-02",
+   "paragraphs": [
+    "International gold is at $3,578 an ounce (+0.00% since 01 Jan), the rupee at ₹93.63 to the dollar, and the Indian jeweller board median at ₹12,592/g for 24K (+0.00%).",
+    "What the world's gold news is about today: Records and profit-taking (5 headlines), Central bank buying (2 headlines), US interest rates (1 headline), The US dollar (1 headline).",
+    "<strong>Records and profit-taking.</strong> Big moves feed on themselves for a while, and sharp rallies attract profit-taking. In the news: <a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JdlFVWG5LSlNObm8tR3BvQXpXV2otb2I5TGRweFRoZzZHMVpxVEd2eFo4eHQta1RleS14WW13Zmp6TmZhNVdJNmlRSGM5TE1Mc2Rv?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Superhumans in 2027? Gold Prices to Surge by 40%? 8 Shocking Predictions Attributed to Baba Vanga!</a> (Erithazhal News); <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9mLVVuNG45RHFtTnVtZ0R2OUNBS3hYSjVnN1QtT19Rd0U5Z1pLY0ljTlhhZ3lCX3lMV0MzdDlDdGtENEdpS25pemZFaUIwZWtkMDRmOG1LSUx0bFVJSG9aeGtndHJtd3hWZm9JWkozNl92b3Rwc1E?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">South Korea&#x27;s Gold Rush: 310 Gold Exchange Branches as Bullion Rally Pushes Shops Into Apartment Complexes</a> (BigGo Finance).",
+    "<strong>Central bank buying.</strong> Central banks have been steady buyers of gold, a large and patient source of demand. In the news: <a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXVvQ2dqN1pZVl9xYzNSVUgtMk9MalE0TjFWVmJvbFoyQzBxUGFadjE3bzY0enEzMkgzQTM2cGlWSU44MjNpb3Q5SzRBcHRZU09kN0FzVGNWbkxTVG9CZkVUbHY1dmZFMFliel9TLWlpYU9oLXVUTzQxZnU0b2dnYzFWTC1zbDgwNS00NTRlVVhoSTAzRTZkQlVn?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold Price Prediction: Central Bank Demand and $5,000 Target</a> (Coinpaper); <a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXlSQ3FSbmNiVHRqZjR4VW9NV1hHS3ZYLVFmMllYVDJIOWpkekUtdHp3UDU1MF9OOXZNUTdRX1psbjhweVZaVEJ4Z2RWQU9XdDZsdnJ0QjlxYThHSEhoeVFqSVRLYmFsMGNla1F0VWN5WU43S0VYTkVNNFFuSEZFOFlUTmdPME1TaWo2QWpjdUpXbU9rX2dMaTMxSWlNeVFxVWJrSXg1RDRjWENJckVFNVBubWI4ajVXcUhTMmZ4ZXU4STBBS2wyT292VUxSSjTSAdQBQVVfeXFMTlJJbS1TMXhBdWFhaTlpTU9Yb3MxbFd2MDFBNW9YVG9tSUNGa01uSzRvZk16Qm83b3h0VVRwamRneWxzTDNFenoyTklMeGNDUmdHVmdRLUpKUGVaZm03Rzgyc2hOdXdzSUNoU0x2LVh6TlZrRWpnUjNkVkI1UnpkQnNBM09SVUR2THlMVUlaMHNIZzUyM0RJQXg2M1RoTGlNSXdnT1kyNmRGY0NpZmRkcGh1SFQ4Q21LS3h4SFZtWmhRZldueGZWR3ZVNXdsMXVKeVQyWDk?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Central banks sensitive to gold prices, but 2027 buying may beat 10-year average: WGC’s Kavita Chacko</a> (Livemint).",
+    "<strong>US interest rates.</strong> Gold pays no interest, so expectations of lower US rates tend to support it and higher rates tend to weigh on it. In the news: <a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNclp3SnJLWDIwLXdaa05DSlZJcHBHYnVRRGlEQVpTX2FBSVptVkNJbW9YakJ6emZKOHJjaEVIT21qSE90dHJlUzNsZTh4emROQUNwNEFya3VnMG03UzdmLUJGeUg4YTBLeVNYeTdqRUhVRk9Oek5oV2JKdDlXaXdFaW5TRXRqZU1JTWxQaA?oc=5\" rel=\"nofollow noopener\" target=\"_blank\">Gold price steadies ahead of Fed minutes as annual losses mount</a> (Indonesian Mining Association).",
+    "High-impact US data due this week: FOMC Meeting Minutes. Gold often moves sharply around these releases; which way is not knowable in advance.",
+    "For buyers: the gap between the cheapest and dearest jeweller on our board is ₹464/g today, and making charges usually differ by more than a day's price move. Compare the <a href=\"https://mygoldrates.com/\">live rates</a> and the <a href=\"https://mygoldrates.com/making-charges-comparison\">making charges</a> before you buy."
+   ],
+   "snap": {
+    "board24": 12591.82,
+    "gold_usd": 3577.629883,
+    "usdinr": 93.627083
+   },
+   "summary": "gold +0.0%, news led by records and profit-taking",
+   "themes": {
+    "central_banks": 2,
+    "dollar": 1,
+    "momentum": 5,
+    "rates": 1,
+    "rupee": 1,
+    "safe_haven": 1
+   }
   }
  }
 }
